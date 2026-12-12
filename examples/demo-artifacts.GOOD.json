@@ -1,0 +1,337 @@
+{
+  "format": "GOOD",
+  "version": 3,
+  "source": "Tacocat demo (synthetic)",
+  "artifacts": [
+    {
+      "setKey": "HuskOfOpulentDreams",
+      "slotKey": "flower",
+      "rarity": 5,
+      "level": 20,
+      "mainStatKey": "hp",
+      "location": "",
+      "lock": false,
+      "totalRolls": 9,
+      "elixirCrafted": false,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 7.8,
+          "initialValue": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 23.3,
+          "initialValue": 7.8
+        },
+        {
+          "key": "def_",
+          "value": 14.6,
+          "initialValue": 7.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 13,
+          "initialValue": 6.5
+        }
+      ]
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "flower",
+      "rarity": 5,
+      "level": 20,
+      "mainStatKey": "hp",
+      "location": "",
+      "lock": false,
+      "totalRolls": 9,
+      "elixirCrafted": false,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 11.7,
+          "initialValue": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 15.5,
+          "initialValue": 7.8
+        },
+        {
+          "key": "def_",
+          "value": 14.6,
+          "initialValue": 7.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 13,
+          "initialValue": 6.5
+        }
+      ]
+    },
+    {
+      "setKey": "HuskOfOpulentDreams",
+      "slotKey": "plume",
+      "rarity": 5,
+      "level": 20,
+      "mainStatKey": "atk",
+      "location": "",
+      "lock": false,
+      "totalRolls": 9,
+      "elixirCrafted": false,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 7.8,
+          "initialValue": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 31.1,
+          "initialValue": 7.8
+        },
+        {
+          "key": "def_",
+          "value": 14.6,
+          "initialValue": 7.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5,
+          "initialValue": 6.5
+        }
+      ]
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "plume",
+      "rarity": 5,
+      "level": 20,
+      "mainStatKey": "atk",
+      "location": "",
+      "lock": false,
+      "totalRolls": 9,
+      "elixirCrafted": false,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 15.6,
+          "initialValue": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 15.5,
+          "initialValue": 7.8
+        },
+        {
+          "key": "def_",
+          "value": 14.6,
+          "initialValue": 7.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5,
+          "initialValue": 6.5
+        }
+      ]
+    },
+    {
+      "setKey": "HuskOfOpulentDreams",
+      "slotKey": "sands",
+      "rarity": 5,
+      "level": 20,
+      "mainStatKey": "def_",
+      "location": "",
+      "lock": false,
+      "totalRolls": 9,
+      "elixirCrafted": false,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 11.7,
+          "initialValue": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 23.3,
+          "initialValue": 7.8
+        },
+        {
+          "key": "atk_",
+          "value": 5.8,
+          "initialValue": 5.8
+        },
+        {
+          "key": "enerRech_",
+          "value": 13,
+          "initialValue": 6.5
+        }
+      ]
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "sands",
+      "rarity": 5,
+      "level": 20,
+      "mainStatKey": "def_",
+      "location": "",
+      "lock": false,
+      "totalRolls": 9,
+      "elixirCrafted": false,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 7.8,
+          "initialValue": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 31.1,
+          "initialValue": 7.8
+        },
+        {
+          "key": "def",
+          "value": 46,
+          "initialValue": 23
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5,
+          "initialValue": 6.5
+        }
+      ]
+    },
+    {
+      "setKey": "HuskOfOpulentDreams",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "level": 20,
+      "mainStatKey": "geo_dmg_",
+      "location": "",
+      "lock": false,
+      "totalRolls": 9,
+      "elixirCrafted": false,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 11.7,
+          "initialValue": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 23.3,
+          "initialValue": 7.8
+        },
+        {
+          "key": "def_",
+          "value": 14.6,
+          "initialValue": 7.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5,
+          "initialValue": 6.5
+        }
+      ]
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "goblet",
+      "rarity": 5,
+      "level": 20,
+      "mainStatKey": "geo_dmg_",
+      "location": "",
+      "lock": false,
+      "totalRolls": 9,
+      "elixirCrafted": false,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 7.8,
+          "initialValue": 3.9
+        },
+        {
+          "key": "critDMG_",
+          "value": 23.3,
+          "initialValue": 7.8
+        },
+        {
+          "key": "def_",
+          "value": 21.9,
+          "initialValue": 7.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 6.5,
+          "initialValue": 6.5
+        }
+      ]
+    },
+    {
+      "setKey": "HuskOfOpulentDreams",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "level": 20,
+      "mainStatKey": "critRate_",
+      "location": "",
+      "lock": false,
+      "totalRolls": 9,
+      "elixirCrafted": false,
+      "substats": [
+        {
+          "key": "critDMG_",
+          "value": 23.3,
+          "initialValue": 7.8
+        },
+        {
+          "key": "def_",
+          "value": 21.9,
+          "initialValue": 7.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 13,
+          "initialValue": 6.5
+        },
+        {
+          "key": "def",
+          "value": 23,
+          "initialValue": 23
+        }
+      ]
+    },
+    {
+      "setKey": "GoldenTroupe",
+      "slotKey": "circlet",
+      "rarity": 5,
+      "level": 20,
+      "mainStatKey": "critDMG_",
+      "location": "",
+      "lock": false,
+      "totalRolls": 9,
+      "elixirCrafted": false,
+      "substats": [
+        {
+          "key": "critRate_",
+          "value": 11.7,
+          "initialValue": 3.9
+        },
+        {
+          "key": "def_",
+          "value": 21.9,
+          "initialValue": 7.3
+        },
+        {
+          "key": "enerRech_",
+          "value": 13,
+          "initialValue": 6.5
+        },
+        {
+          "key": "def",
+          "value": 23,
+          "initialValue": 23
+        }
+      ]
+    }
+  ]
+}
