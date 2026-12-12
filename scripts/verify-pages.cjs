@@ -5,8 +5,9 @@ const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '../dist');
 const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const required = ['index.html', '.nojekyll', 'LICENSE.txt', 'THIRD_PARTY_NOTICES.txt',
-  'js/app.js', 'js/db.js', 'js/ui.js', 'js/lang/eng.js', 'js/lang/rus.js', 'css/ui.css',
-  'help/kor/getting-started.html', 'examples/demo-artifacts.GOOD.json'];
+  'js/app.js', 'js/db.js', 'js/ui.js', 'js/lang/eng.js', 'js/lang/rus.js', 'js/lang/kor.js', 'css/ui.css',
+  'help/kor/getting-started.html', 'help/kor/changelog.html', 'help/kor/policy.html', 'help/kor/guide.css',
+  'examples/demo-artifacts.GOOD.json'];
 for (const file of required) assert(fs.existsSync(path.join(root, file)) && fs.statSync(path.join(root, file)).isFile(), `Missing build file: ${file}`);
 assert(!/googletagmanager|G-CMGX4MB2H4|calc\.eugw\.ru\/images/.test(index), 'Inherited tracking or site identity remains in the entry page');
 assert(!/(?:src|href)=["']\/(?!\/)/.test(index), 'Root-relative entry assets break project Pages');
@@ -34,3 +35,4 @@ for (const name of workers) {
   }
 }
 console.log(`Pages bundle verified: ${required.length} required files, ${references} CSS assets, ${workers.length} worker/lazy chunks.`);
+require('node:child_process').execFileSync(process.execPath, [path.resolve(__dirname, 'verify-korean.cjs'), '--dist'], {stdio: 'inherit'});
