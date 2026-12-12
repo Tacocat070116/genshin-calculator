@@ -1,14 +1,12 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Genshin Impact Damage Calculator &amp; Artifact Optimizer</title>
-    <meta name="description" content="Free Genshin Impact damage calculator with character, weapon, artifact, party, reaction, and artifact optimization tools.">
-    <link rel="canonical" href="https://calc.eugw.ru/">
-    <meta property="og:title" content="Genshin Impact Damage Calculator &amp; Artifact Optimizer" />
-    <meta property="og:description" content="Genshin Impact damage calculator with character, weapon, artifact, party, reaction, and artifact optimization tools. Калькулятор Genshin Impact, подбор артефактов и оружия." />
-    <meta property="og:url" content="https://calc.eugw.ru/" />
-    <meta property="og:image" content="https://calc.eugw.ru/images/share.jpg" />
+    <title>원신 성유물 계산기 · Tacocat</title>
+    <meta name="description" content="ASPirine과 EugW 공개 소스를 기반으로 한 원신 성유물 최적화·피해량 계산기. 캐릭터, 무기, 성유물, 파티 버프와 로테이션을 비교하세요.">
+    <meta property="og:title" content="원신 성유물 계산기 · Tacocat" />
+    <meta property="og:description" content="성유물 조합 최적화, 피해량 비교, GOOD 파일 가져오기와 로컬 백업을 지원하는 독립 커뮤니티 포크입니다." />
+    <meta name="theme-color" content="#252c3d">
     <meta name="viewport" content="width=device-width">
     <link rel="icon" href="images/favicon.png">
     <link href="css/ui.css?<%= version %>" rel="stylesheet">
@@ -24,14 +22,9 @@
             }
         }
 
+        document.documentElement.lang = lang === 'rus' ? 'ru' : 'en';
+
         document.write('<'+ 'script' +' src="./js/lang/'+ lang +'.js?<%= version %>"></' + 'script>');
-    </script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CMGX4MB2H4"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-CMGX4MB2H4');
     </script>
 </head>
 <body>
@@ -47,12 +40,14 @@
         <div class="gi-main-copyright">
             <a class="gi-lang-switch lang-rus" href="#"><div class="flag flag-rus"></div><u>Русский</u></a>
             <a class="gi-lang-switch lang-eng" href="#"><div class="flag flag-eng"></div><u>English</u></a>
+            <a href="help/kor/getting-started.html" target="_blank" rel="noopener">한국어 사용법</a>
             <span class="gi-spacer"></span>
             <span class="gi-copyright-text"></span>
             <span class="gi-sync-status"></span>
         </div>
     </div>
     <div class="tooltip-wrapper"></div>
+    <noscript><p>이 계산기는 JavaScript가 필요합니다. 브라우저에서 JavaScript를 허용한 뒤 다시 열어 주세요.</p></noscript>
     <script src="js/app.js?<%= version %>"></script>
     <script src="js/db.js?<%= version %>"></script>
     <script src="js/ui.js?<%= version %>"></script>
