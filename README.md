@@ -1,6 +1,6 @@
 # 원신 성유물 계산기 · Tacocat
 
-ASPirine 원작과 **EugW/calculator의 유지보수 후속판**을 기반으로 한 독립 GitHub Pages 포크입니다. 원작과 같은 계산 화면과 계산 엔진을 사용하면서, 원작 5.8 이후에 추가된 계산 정의를 이어받았습니다.
+ASPirine 원작과 **EugW/calculator의 유지보수 후속판**을 기반으로 한 독립 GitHub Pages 포크입니다. 계산 엔진과 성유물 최적화 기능을 이어받고, **MANOR의 민트·다크 테마와 메뉴 구성**, **한국어 언어 팩**을 결합했습니다. 원작 5.8 이후에 추가된 계산 정의도 포함합니다.
 
 계산기: [원신 성유물 계산기 · Tacocat](https://tacocat070116.github.io/genshin-calculator/)
 
@@ -18,7 +18,9 @@ ASPirine 원작과 **EugW/calculator의 유지보수 후속판**을 기반으로
 - GOOD 성유물 파일 가져오기·내보내기, 중복 확인 및 미지원 항목 안내
 - 브라우저 로컬 저장, 전체 백업 JSON과 복원, 해시 기반 빌드 링크
 - 보유한 Enka JSON 파일 가져오기
-- 원본 영어·러시아어 UI와 별도의 한국어 사용 안내
+- 한국어·영어·러시아어 UI, 브라우저 언어 감지와 선택 기억
+- MANOR 스타일의 민트·다크 테마, 설정·분석·보관함 메뉴, GOOD 가져오기·성유물 추천 바로가기
+- 한국어 게임 이름·설명과 계산기 안내, 변경 이력·데이터 보관 안내
 
 현재 기준은 **EugW 앱 3.7.7 / 게임 7.2 관련 데이터**입니다. 캐릭터 계산 정의 129개(여행자 원소별 정의 포함), 성유물 63세트, 무기 248개가 등록되어 있습니다. 이는 모든 게임 콘텐츠나 모든 계산 결과를 독립적으로 실측 검증했다는 뜻이 아닙니다. 목록 대조와 제외 항목은 [데이터 지원 범위](docs/DATA_SUPPORT.md)에 기록합니다.
 
@@ -27,7 +29,7 @@ ASPirine 원작과 **EugW/calculator의 유지보수 후속판**을 기반으로
 새 도메인은 원작 사이트의 브라우저 저장소에 접근할 수 없습니다.
 
 1. 원작의 Settings에서 전체 백업 또는 GOOD 성유물 파일을 내보냅니다.
-2. 이 계산기의 Settings에서 전체 백업을 복원하거나 GOOD 파일을 가져옵니다.
+2. 이 계산기의 **보관함 → 백업·환경 설정**에서 전체 백업을 복원하거나, 상단 **GOOD 가져오기**를 누릅니다.
 3. 가져오기 미리보기의 정상·중복·제외 개수를 확인합니다.
 4. 장비·버프·특성 레벨을 확인한 뒤 최적화할 공격이나 로테이션을 선택합니다.
 
@@ -36,6 +38,16 @@ ASPirine 원작과 **EugW/calculator의 유지보수 후속판**을 기반으로
 전체 백업 복원은 파일에 포함된 목록에만 적용됩니다. 예를 들어 성유물만 포함된 백업은 캐릭터·로테이션을 변경하지 않습니다. 명시적으로 빈 목록을 포함한 경우에는 해당 목록을 비우며, 잘못된 백업 내용은 저장을 변경하기 전에 거부합니다.
 
 동작을 시험할 때는 [합성 예제 성유물 10개](examples/demo-artifacts.GOOD.json)를 사용할 수 있습니다. 예제는 실제 플레이어의 데이터가 아닙니다.
+
+## 한국어와 MANOR 인터페이스
+
+상단 언어 메뉴에서 **한국어 / English / Русский**를 선택합니다. 첫 방문에는 브라우저 언어를 따르며, 선택한 언어와 테마를 이 브라우저에 기억합니다. 한국어를 직접 지정한 주소는 `?lang=kor`입니다.
+
+게임에 실제로 있는 이름과 설명은 같은 TextMap ID의 영어·한국어를 연결했습니다. 출처는 `DimbreathBot/AnimeGameData`의 고정된 7.2 데이터 스냅샷 `a311cd77d7dafbd2bedc7d3cac4e986c6125b586`이며, 항목별 ID와 변환 방식은 `data/locales/ko/official-provenance.json`에 기록합니다. 이는 게임의 한국어 리소스를 사용하는 커뮤니티 계산기입니다.
+
+계산기 전용 조건·요약·메뉴 문장은 한국어로 별도 작성합니다. 동적으로 바뀌는 수치, 정련 배율, 효과 범위와 스킬 연결은 원래 계산기와 맞춥니다. 공식 문장에 더 많은 효과가 적혀 있다는 이유로 계산 엔진에 없는 효과를 지원한다고 표시하지 않습니다. [한국어 데이터·재생성 안내](docs/KOREAN_TRANSLATION.md)에서 구분과 검토 이력을 확인할 수 있습니다.
+
+MANOR 디자인 참조는 `Tacocat070116/manor-identity-v`의 `e51ee8fe8819b99a013a4b36970b475a66a510be`입니다. 민트·다크 색상, 한국어 시스템 글꼴, 둥근 카드·버튼과 메뉴 스타일을 계산기의 기존 기능에 맞췄습니다. 계산기 저장소와 배포는 독립적으로 유지합니다.
 
 ## GitHub Pages 배포
 
@@ -86,7 +98,7 @@ GitHub Pages는 서버 코드를 실행하지 않습니다. 공개 소스에 포
 
 `gpuFusedNode`, `gpuRotationOptimizer`, `artifactActionRV`, `artifactActionPredictor`, `artifactActionProjection`, `prepPoolDawn`
 
-GPU가 있는 적절한 개발 환경에서는 `npm test`로 전체 테스트를 실행할 수 있습니다. `npm run test:gpu`는 그중 `gpuFusedNode` 파일을 실행하는 개별 명령입니다. GPU를 사용하지 않은 테스트 결과를 GPU 실기기 검증으로 표현하지 않습니다. `npm run verify:pages`는 빌드 필수 파일, CSS 자산, 워커 의존성과 프로젝트 하위 경로 호환성을 검사합니다. 실제 실행 범위는 [검증 기록](docs/VERIFICATION.md)에 남겼습니다.
+GPU가 있는 적절한 개발 환경에서는 `npm test`로 전체 테스트를 실행할 수 있습니다. `npm run test:gpu`는 그중 `gpuFusedNode` 파일을 실행하는 개별 명령입니다. GPU를 사용하지 않은 테스트 결과를 GPU 실기기 검증으로 표현하지 않습니다. `npm run verify:pages`는 빌드 필수 파일, CSS 자산, 워커 의존성과 프로젝트 하위 경로 호환성을 검사하고, 한국어 누락·수치 자리표시자·조건식·스킬 연결 손실이 있으면 실패합니다. 실제 실행 범위는 [검증 기록](docs/VERIFICATION.md)에 남겼습니다.
 
 ## 이후 업데이트
 
@@ -102,6 +114,8 @@ git log --oneline HEAD..upstream/main
 
 ## 출처
 
+- [MANOR 디자인 참조](https://github.com/Tacocat070116/manor-identity-v/tree/e51ee8fe8819b99a013a4b36970b475a66a510be)
+- [한국어 게임 텍스트 스냅샷](https://github.com/DimbreathBot/AnimeGameData/tree/a311cd77d7dafbd2bedc7d3cac4e986c6125b586)
 - [원작 ASPirine](https://github.com/aspirineilia/genshin_calc_pub)
 - [유지보수 후속판 EugW/calculator](https://github.com/EugW/calculator)
 - 기준 커밋: `6080b3ea1764cbd0e8e6d20fbaa23ded89d35ce4`

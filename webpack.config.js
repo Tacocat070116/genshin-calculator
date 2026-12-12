@@ -46,7 +46,7 @@ module.exports = (env, argv) => {
                 title: '원신 성유물 계산기 · Tacocat',
                 template: 'src/index.ejs',
                 templateParameters: {
-                    'version': pkg.version,
+                    'version': pkg.version + '-ko-manor-20261212',
                 },
                     excludeChunks: ['cli'],
             }),

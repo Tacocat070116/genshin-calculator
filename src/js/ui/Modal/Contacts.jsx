@@ -62,10 +62,10 @@ class ContactsComponent extends React.Component {
                     <p>{lang.get('static_site.credits')}</p>
                     <p>{lang.get('static_site.data_version')}</p>
                     <div className="contacts-links">
-                        <a className="contacts-link" href={upstreamSource} target="_blank" rel="noopener noreferrer">EugW / calculator</a>
-                        <a className="contacts-link" href={originalSource} target="_blank" rel="noopener noreferrer">ASPirine / source</a>
-                        <a className="contacts-link" href="./LICENSE.txt" target="_blank" rel="noopener noreferrer">MIT License</a>
-                        <a className="contacts-link" href="./THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener noreferrer">Third-party notices</a>
+                        <a className="contacts-link" href={upstreamSource} target="_blank" rel="noopener noreferrer">{lang.get('locale_helper.source_upstream')}</a>
+                        <a className="contacts-link" href={originalSource} target="_blank" rel="noopener noreferrer">{lang.get('locale_helper.source_original')}</a>
+                        <a className="contacts-link" href="./LICENSE.txt" target="_blank" rel="noopener noreferrer">{lang.get('locale_helper.license')}</a>
+                        <a className="contacts-link" href="./THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener noreferrer">{lang.get('locale_helper.third_party')}</a>
                     </div>
                     <p>{lang.get('static_site.services')}</p>
                     <ControlsBar>

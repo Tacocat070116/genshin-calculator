@@ -9,6 +9,20 @@ import { TitledButton } from "../Inputs/Buttons";
 
 let lang = new Lang();
 
+const optimizerErrorKeys = {
+    'WebGPU is unavailable on this device': 'webgpu',
+    'WebGPU forced-outcome search is unavailable on this device': 'webgpu',
+    'WebGPU not initialized': 'gpu_prepare',
+    'GPU optimizer not prepared': 'gpu_prepare',
+    'Artifact optimization failed': 'failed',
+    'Optimization failed': 'failed',
+    'Worker error': 'worker',
+    'Worker factory failed to create a worker': 'worker_start',
+    'Artifact worker returned an invalid message': 'invalid_result',
+    'Artifact worker returned an invalid result': 'invalid_result',
+    'Optimization returned an invalid result': 'invalid_result',
+};
+
 export class SuggestProgressModal extends React.Component {
     constructor(props) {
         super(props);
@@ -109,7 +123,12 @@ export class SuggestProgressModal extends React.Component {
                 <ElapsedTime started={this.state.started} />
                 {this.state.error && (
                     <div className="error-message" style={{ color: '#ff6b6b', padding: '10px', background: 'rgba(255,107,107,0.1)', borderRadius: '4px', margin: '10px 0' }}>
-                        <strong>Error:</strong> {this.state.error}
+                        <strong>{lang.get('locale_helper.error')}:</strong>{' '}
+                        {lang.get('optimizer_error.' + (optimizerErrorKeys[this.state.error] || 'failed'))}
+                        <details>
+                            <summary>{lang.get('locale_helper.technical_details')}</summary>
+                            <div>{String(this.state.error)}</div>
+                        </details>
                     </div>
                 )}
                 {this.state.threads.length > 1 ?

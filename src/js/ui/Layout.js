@@ -1,4 +1,5 @@
 import $ from "jquery";
+import { ManorShell } from './ManorShell';
 
 import 'simplebar/dist/simplebar.css';
 import "../../css/ui/Layout.css"
@@ -13,6 +14,7 @@ export class Layout {
     constructor() {
         this.initialized = 0;
         this.prevIsNarrow = null;
+        this.shell = new ManorShell(this);
     }
 
     init(app) {
@@ -25,6 +27,7 @@ export class Layout {
         $('.gi-copyright-text').html(UI.Lang.get('layout.copyright'));
         $('.gi-version').html('<a href="#" class="link-whats-new">'+ app.version.replace(/[^\d\.]/, '') +'</a>');
 
+        this.shell.init();
         this.bindEvents();
 
         UI.CharTab.init(app);
@@ -73,11 +76,24 @@ export class Layout {
 
         $('body').addClass(UI.Lang.getLang());
 
+        this.toggleLayout(this.windowWidth() < 1100);
+        this.updateWorkspaceHeight();
+        this.shell.updateActive();
+
         this.showChangelog();
     }
 
+    createTabButton(name, tabClass) {
+        const label = this.shell.tabLabel(name);
+        const tab = $('<button type="button" class="gi-tab-item"></button>')
+            .addClass(tabClass).attr({'data-tab': tabClass, 'aria-label': label, 'aria-controls': 'panel-' + name});
+        tab.append('<span class="gi-tab-item-inner" aria-hidden="true"></span>');
+        tab.append($('<span class="gi-tab-label"></span>').text(label));
+        return tab;
+    }
+
     addRightTab(name, tabClass, containerClass) {
-        let tab = $('<div class="gi-tab-item '+ tabClass +'" data-tab="'+ tabClass +'"><div class="gi-tab-item-inner"></div></div>');
+        let tab = this.createTabButton(name, tabClass);
         let tab2 = tab.clone();
 
         tab.appendTo('.gi-layout-right-tabs');
@@ -85,7 +101,9 @@ export class Layout {
         tab2.appendTo('.gi-layout-left-tabs');
 
         let container = $('<div class="gi-tab-right gi-tab-container '+ containerClass +'" data-tab="'+ tabClass +'"></div>');
+        container.attr({id: 'panel-' + name, role: 'region', 'aria-label': this.shell.tabLabel(name)});
         container.appendTo('.gi-layout-right-content');
+        this.shell.registerTab(name, 'right');
 
         if ($('.gi-layout-right-tabs .gi-tab-item').length == 1) {
             tab.trigger('click');
@@ -93,11 +111,13 @@ export class Layout {
     }
 
     addLeftTab(name, tabClass, containerClass) {
-        let tab = $('<div class="gi-tab-item '+ tabClass +'" data-tab="'+ tabClass +'"><div class="gi-tab-item-inner"></div></div>');
+        let tab = this.createTabButton(name, tabClass);
         let container = $('<div class="gi-tab-left gi-tab-container '+ containerClass +'" data-tab="'+ tabClass +'"></div>');
+        container.attr({id: 'panel-' + name, role: 'region', 'aria-label': this.shell.tabLabel(name)});
 
         tab.appendTo('.gi-layout-left-tabs');
         container.appendTo('.gi-layout-left-content');
+        this.shell.registerTab(name, 'left');
 
         if ($('.gi-layout-left-tabs .gi-tab-item').length == 1) {
             tab.trigger('click');
@@ -121,7 +141,7 @@ export class Layout {
         // A portal modal can remain open when responsive layout changes the active tab.
         UI.ArtifactsTab.component?.reshapeModal?.invalidate();
 
-        let changed = this.toggleLayout($(window).width() < 1150);
+        let changed = this.toggleLayout(this.windowWidth() < 1100);
         if (!changed) {
             this.refreshActiveTabs(opts);
         }
@@ -131,7 +151,12 @@ export class Layout {
     }
 
     showTab(name) {
-        $('.gi-tab-item.gi-'+ name +'-tab:visible').trigger('click');
+        // Legacy controls retain their event bindings behind the grouped menu.
+        const tabs = $('.gi-tab-item').filter((_, item) => item.dataset.tab === 'gi-' + name + '-tab');
+        const target = this.isMobile()
+            ? tabs.filter((_, item) => item.closest('.gi-layout-left-tabs'))
+            : tabs.not('.tab-narrow');
+        target.first().trigger('click');
     }
 
     refreshActiveTabs() {
@@ -151,6 +176,7 @@ export class Layout {
     }
 
     refreshTab(tabName) {
+        if (!tabName) return;
         $('.gi-tab-container[data-tab='+ tabName +']').trigger('tab_active');
     }
 
@@ -184,11 +210,12 @@ export class Layout {
     }
 
     showChangelog() {
-        let lastVersion = (localStorage.last_version || '').replace(/[^\d\.]/, '');
+        let lastVersion = '';
+        try { lastVersion = (window.localStorage.getItem('last_version') || '').replace(/[^\d\.]/, ''); } catch (_) {}
         let curVersion = this.app.version.replace(/[^\d\.]/, '');
 
         if (lastVersion != curVersion) {
-            localStorage.last_version = this.app.version;
+            try { window.localStorage.setItem('last_version', this.app.version); } catch (_) {}
 
             if (lastVersion) {
                 UI.WindowHelp.show(UI.Lang.get('modal_window.changelog'), 'changelog');
@@ -201,10 +228,9 @@ export class Layout {
 
         if (this.prevIsNarrow != isNarrow) {
             this.prevIsNarrow = isNarrow;
-            if (isNarrow) {
-                $(window).trigger('resize');
-            }
             this.refreshTabsVisibility();
+            this.updateWorkspaceHeight();
+            this.shell.updateActive();
             return true;
         }
 
@@ -212,6 +238,8 @@ export class Layout {
     }
 
     showLeftTab(tabName) {
+        if (!tabName) return;
+        $('.gi-tab-left.gi-tab-container').hide();
         $('.gi-layout-left-tabs .gi-tab-item').removeClass('active');
         $('.gi-tab-item[data-tab='+ tabName +']').addClass('active');
         $('.gi-tab-container[data-tab='+ tabName +']').show().trigger('tab_active');
@@ -220,6 +248,8 @@ export class Layout {
     }
 
     showRightTab(tabName) {
+        if (!tabName) return;
+        $('.gi-tab-right.gi-tab-container').hide();
         $('.gi-layout-right-tabs .gi-tab-item').removeClass('active');
         $('.gi-tab-item[data-tab='+ tabName +']').addClass('active');
         $('.gi-tab-container[data-tab='+ tabName +']').show().trigger('tab_active');
@@ -229,6 +259,7 @@ export class Layout {
 
     inTabChangeActions() {
         document.dispatchEvent(new Event('dropdown_open'));
+        this.shell.updateActive();
     }
 
     isMobile() {
@@ -251,6 +282,17 @@ export class Layout {
         return Math.max(window.innerHeight, document.documentElement.clientHeight);
     }
 
+    updateWorkspaceHeight() {
+        const workspace = document.querySelector('.gi-main-container');
+        if (!workspace) return;
+        if (this.isMobile()) {
+            workspace.style.height = '';
+        } else {
+            const top = workspace.getBoundingClientRect().top + window.scrollY;
+            workspace.style.height = Math.max(420, window.innerHeight - top - 16) + 'px';
+        }
+    }
+
     bindEvents() {
         let that = this;
 
@@ -268,17 +310,10 @@ export class Layout {
             that.showRightTab($(this).data('tab'));
         });
 
-        $('.gi-main-container').height( $(window).height() - 35 );
-
         $(window).resize(function() {
-            $('.gi-main-container').height( $(window).height() - 35 );
             $('.tooltip-wrapper').hide();
-            that.toggleLayout($(window).width() < 1150);
-        });
-
-        $('.gi-lang-switch').on('click', function() {
-            localStorage.lang = $(this).hasClass('lang-rus') ? 'rus' : 'eng';
-            window.location.reload();
+            if (that.initialized) that.toggleLayout(that.windowWidth() < 1100);
+            that.updateWorkspaceHeight();
         });
 
         $(document).on('mouseover', '[data-tooltip]', function() {

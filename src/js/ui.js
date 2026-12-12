@@ -72,6 +72,8 @@ import { Sync } from './ui/Components/Sync.jsx';
 import { WeaponSuggestTab } from './ui/Tab/WeaponSuggest';
 import { WeaponTab } from './ui/Tab/Weapon';
 import { GoodImportModal } from './ui/Modal/GoodImport.jsx';
+// Keep the shared theme after component styles so it can adapt legacy controls.
+import '../css/ui/ManorTheme.css';
 window.UI = {
     Layout: new Layout(),
     Lang: new Lang(),

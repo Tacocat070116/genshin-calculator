@@ -1,0 +1,1089 @@
+{
+  "enemy_name.annihilation_specialist_mek": {
+    "calculatorEnglish": "Annihilation Specialist Mek",
+    "hash": "1733933024",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Annihilation Specialist Mek",
+    "sourceId": 40690,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.assault_specialist_mek": {
+    "calculatorEnglish": "Assault Specialist Mek",
+    "hash": "68049912",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Assault Specialist Mek",
+    "sourceId": 40688,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.azhdaha": {
+    "calculatorEnglish": "Azhdaha",
+    "hash": "3423291280",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Azhdaha",
+    "sourceId": 90401,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.blessbone_flying_serpent": {
+    "calculatorEnglish": "Blessbone Flying Serpent",
+    "hash": "2495079336",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Consecrated Flying Serpent",
+    "sourceId": 61005,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.blessbone_red_vulture": {
+    "calculatorEnglish": "Blessbone Red Vulture",
+    "hash": "471079624",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Consecrated Red Vulture",
+    "sourceId": 61003,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.blessbone_scorpion": {
+    "calculatorEnglish": "Blessbone Scorpion",
+    "hash": "2093293080",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Consecrated Scorpion",
+    "sourceId": 61004,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.bronzelock": {
+    "calculatorEnglish": "Bronzelock",
+    "hash": "1330898551",
+    "sourceEnglish": "\"Bronzelock\"",
+    "sourceId": 10433,
+    "sourceTable": "MonsterTitleExcelConfigData"
+  },
+  "enemy_name.childe": {
+    "calculatorEnglish": "Childe",
+    "hash": "2530910000",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Childe",
+    "sourceId": 90301,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.cineas": {
+    "calculatorEnglish": "Cineas",
+    "hash": "2681026391",
+    "sourceEnglish": "Cineas",
+    "sourceId": 10272,
+    "sourceTable": "MonsterTitleExcelConfigData"
+  },
+  "enemy_name.consecrated_fanged_beast": {
+    "calculatorEnglish": "Consecrated Fanged Beast\\",
+    "hash": "3698647784",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Consecrated Fanged Beast",
+    "sourceId": 61002,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.construction_specialist_mek": {
+    "calculatorEnglish": "Construction Specialist Mek",
+    "hash": "3581880152",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Construction Specialist Mek",
+    "sourceId": 40692,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.cryo_hypostasis": {
+    "calculatorEnglish": "Cryo Hypostasis",
+    "hash": "937575072",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Cryo Hypostasis",
+    "sourceId": 405,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.deianeira_of_snezhevna": {
+    "calculatorEnglish": "Deianeira of Snezhevna",
+    "hash": "1368626799",
+    "sourceEnglish": "Deianeira of Snezhevna",
+    "sourceId": 10228,
+    "sourceTable": "MonsterTitleExcelConfigData"
+  },
+  "enemy_name.electro_abyss_mage": {
+    "calculatorEnglish": "Electro Abyss Mage",
+    "hash": "1299643312",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Electro Abyss Mage",
+    "sourceId": 20104,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.electro_cicin": {
+    "calculatorEnglish": "Electro Cicin",
+    "hash": "2662119256",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Electro Cicin",
+    "sourceId": 60601,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.electro_hypostasis": {
+    "calculatorEnglish": "Electro Hypostasis",
+    "hash": "2576416432",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Electro Hypostasis",
+    "sourceId": 401,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.fatui_anemoboxer_vanguard": {
+    "calculatorEnglish": "Anemoboxer Vanguard",
+    "hash": "1426306032",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Fatui Skirmisher - Anemoboxer Vanguard",
+    "sourceId": 30105,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.fatui_cryogunner_legionnaire": {
+    "calculatorEnglish": "Cryogunner Legionnaire",
+    "hash": "995929064",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Fatui Skirmisher - Cryogunner Legionnaire",
+    "sourceId": 30101,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.fatui_mirror_maiden": {
+    "calculatorEnglish": "Fatui Mirror Maiden",
+    "hash": "1709718152",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Mirror Maiden",
+    "sourceId": 30501,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.fatui_pyroslinger_bracer": {
+    "calculatorEnglish": "Pyroslinger Bracer",
+    "hash": "1434878968",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Fatui Skirmisher - Pyroslinger Bracer",
+    "sourceId": 30106,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.floating_fungus": {
+    "calculatorEnglish": "Floating Fungus",
+    "hash": "2148393656",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Floating Hydro Fungus",
+    "sourceId": 60901,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hilichurl_grenadier_cryo": {
+    "calculatorEnglish": "Hilichurl Cryo Grenadier",
+    "hash": "2456790624",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Cryo Hilichurl Grenadier",
+    "sourceId": 10113,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hilichurl_grenadier_electro": {
+    "calculatorEnglish": "Hilichurl Electro Grenadier",
+    "hash": "2167729784",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Electro Hilichurl Grenadier",
+    "sourceId": 10116,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hilichurl_guard_ice_shield": {
+    "calculatorEnglish": "Hilichurl Ice shield",
+    "hash": "3034105440",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Ice Shield Hilichurl Guard",
+    "sourceId": 10114,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hilichurl_guard_rock_shield": {
+    "calculatorEnglish": "Hilichurl Rock shield",
+    "hash": "1779087960",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Rock Shield Hilichurl Guard",
+    "sourceId": 10112,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hilichurl_guard_wooden_shield": {
+    "calculatorEnglish": "Hilichurl Wooden shield",
+    "hash": "2491960152",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Wooden Shield Hilichurl Guard",
+    "sourceId": 10103,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hilichurl_shooter_cryo": {
+    "calculatorEnglish": "Hilichurl Cryo Shooter",
+    "hash": "2598026680",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Cryo Hilichurl Shooter",
+    "sourceId": 10109,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hilichurl_shooter_electro": {
+    "calculatorEnglish": "Hilichurl Electro Shooter",
+    "hash": "2963928784",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Electro Hilichurl Shooter",
+    "sourceId": 10110,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hilichurl_shooter_pyro": {
+    "calculatorEnglish": "Hilichurl Pyro Shooter",
+    "hash": "41061888",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Pyro Hilichurl Shooter",
+    "sourceId": 10105,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hydro_abyss_mage": {
+    "calculatorEnglish": "Hydro Abyss Mage",
+    "hash": "2267848368",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Hydro Abyss Mage",
+    "sourceId": 20103,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hydro_mimic_finch": {
+    "calculatorEnglish": "Finch",
+    "hash": "1517871784",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Hydro Mimic Finch",
+    "sourceId": 505,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hydro_mimic_mallard": {
+    "calculatorEnglish": "Mallard",
+    "hash": "2454509256",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Hydro Mimic Mallard",
+    "sourceId": 506,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hydro_mimic_raptor": {
+    "calculatorEnglish": "Raptor",
+    "hash": "1727202056",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Hydro Mimic Raptor",
+    "sourceId": 509,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.hydro_slime": {
+    "calculatorEnglish": "Hydro Slime",
+    "hash": "1266302080",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Hydro Slime",
+    "sourceId": 110,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.infinitesimal": {
+    "calculatorEnglish": "Infinitesimal",
+    "hash": "2883185504",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "\"Infinitesimal\"",
+    "sourceId": 62704,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.iniquitous_baptist": {
+    "calculatorEnglish": "Iniquitous Baptist",
+    "hash": "1840128680",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Iniquitous Baptist",
+    "sourceId": 21005,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.kairagi_dancing_thunder": {
+    "calculatorEnglish": "Kairagi: Dancing Thunder",
+    "hash": "756202072",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Kairagi: Dancing Thunder",
+    "sourceId": 51001,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.kairagi_fiery_might": {
+    "calculatorEnglish": "Kairagi: Fiery Might",
+    "hash": "2117606112",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Kairagi: Fiery Might",
+    "sourceId": 51002,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.koholasaurus": {
+    "calculatorEnglish": "Koholasaur",
+    "hash": "70228952",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Koholasaurus",
+    "sourceId": 62102,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.lawachurl_frostarm": {
+    "calculatorEnglish": "Frostarm Lawachurl",
+    "hash": "3926747992",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Frostarm Lawachurl",
+    "sourceId": 10204,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.liam": {
+    "calculatorEnglish": "Liam",
+    "hash": "2133536752",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Liam",
+    "sourceId": 50108,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.maguu_kenki": {
+    "calculatorEnglish": "Maguu Kenki",
+    "hash": "1759704776",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Maguu Kenki",
+    "sourceId": 50901,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.ninianne_of_the_lake": {
+    "calculatorEnglish": "Ninianne of the Lake",
+    "hash": "641147583",
+    "sourceEnglish": "Ninianne of the Lake",
+    "sourceId": 10194,
+    "sourceTable": "MonsterTitleExcelConfigData"
+  },
+  "enemy_name.nobushi_hitsukeban": {
+    "calculatorEnglish": "Nobushi: Hitsukeban",
+    "hash": "2410706536",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Nobushi: Hitsukeban",
+    "sourceId": 50802,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.nobushi_jintouban": {
+    "calculatorEnglish": "Nobushi: Jintouban",
+    "hash": "2854296128",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Nobushi: Jintouban",
+    "sourceId": 50801,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.nobushi_kikouban": {
+    "calculatorEnglish": "Nobushi: Kikouban",
+    "hash": "628782592",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Nobushi: Kikouban",
+    "sourceId": 50803,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.potapos_solidarity": {
+    "calculatorEnglish": "Potapo's Solidarity",
+    "hash": "3147089431",
+    "sourceEnglish": "\"Potapo's Solidarity\"",
+    "sourceId": 10446,
+    "sourceTable": "MonsterTitleExcelConfigData"
+  },
+  "enemy_name.pyro_hypostasis": {
+    "calculatorEnglish": "Pyro Hypostasis",
+    "hash": "374970280",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Pyro Hypostasis",
+    "sourceId": 406,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.rockfond_rifthound": {
+    "calculatorEnglish": "Rockfond Rifthound",
+    "hash": "2930642840",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Rockfond Rifthound",
+    "sourceId": 20501,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.rockfond_rifthound_whelp": {
+    "calculatorEnglish": "Rockfond Rifthound Whelp",
+    "hash": "4040204968",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Rockfond Rifthound Whelp",
+    "sourceId": 20401,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.rocky_avildsen": {
+    "calculatorEnglish": "Rocky Avildsen",
+    "hash": "2178384448",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Rocky Avildsen",
+    "sourceId": 50602,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.ruin_grader": {
+    "calculatorEnglish": "Ruin Grader",
+    "hash": "399633064",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Ruin Grader",
+    "sourceId": 40103,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.ruler_of_the_chizhang_mountains_yiji": {
+    "calculatorEnglish": "Ruler of the Chizhang Mountains: Yij",
+    "hash": "1195283304",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Ruler of the Chizhang Mountains: Yiji",
+    "sourceId": 60402,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.shouki_no_kami": {
+    "calculatorEnglish": "Shouki no Kami, the Prodigal",
+    "hash": "2221927144",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Shouki no Kami, the Prodigal",
+    "sourceId": 90701,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.spirit_of_the_fallen_dawnstar": {
+    "calculatorEnglish": "Spirit of the Fallen Dawnstar",
+    "hash": "706705087",
+    "sourceEnglish": "\"Spirit of the Fallen Dawnstar\"",
+    "sourceId": 10448,
+    "sourceTable": "MonsterTitleExcelConfigData"
+  },
+  "enemy_name.stormterrorr": {
+    "calculatorEnglish": "Stormterror",
+    "hash": "390703016",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Stormterror",
+    "sourceId": 90101,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.suppression_specialist_mek": {
+    "calculatorEnglish": "Suppression Specialist Mek",
+    "hash": "1387101112",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Suppression Specialist Mek",
+    "sourceId": 40689,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.tepetlisaurus": {
+    "calculatorEnglish": "Tepetlisaur",
+    "hash": "2707723824",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Tepetlisaurus",
+    "sourceId": 62002,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.the_knave": {
+    "calculatorEnglish": "The Knave",
+    "hash": "4146578024",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "The Knave",
+    "sourceId": 91001,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.thundercraven_rifthound": {
+    "calculatorEnglish": "Thundercraven Rifthound",
+    "hash": "2530429496",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Thundercraven Rifthound",
+    "sourceId": 20502,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.thundercraven_rifthound_whelp": {
+    "calculatorEnglish": "Thundercraven Rifthound Whelp",
+    "hash": "717375112",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Thundercraven Rifthound Whelp",
+    "sourceId": 20402,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.treasure_hoarder_crusher": {
+    "calculatorEnglish": "Crusher",
+    "hash": "2325739152",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Treasure Hoarders: Crusher",
+    "sourceId": 50701,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.treasure_hoarder_cryo_potioneer": {
+    "calculatorEnglish": "Cryo Potioneer",
+    "hash": "361009904",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Treasure Hoarders: Cryo Potioneer",
+    "sourceId": 50106,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.treasure_hoarder_electro_potioneer": {
+    "calculatorEnglish": "Electro Potioneer",
+    "hash": "1521590128",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Treasure Hoarders: Electro Potioneer",
+    "sourceId": 50105,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.treasure_hoarder_gravedigger": {
+    "calculatorEnglish": "Gravedigger",
+    "hash": "28706608",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Treasure Hoarders: Gravedigger",
+    "sourceId": 50302,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.treasure_hoarder_handyman": {
+    "calculatorEnglish": "Handyman",
+    "hash": "3123684272",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Treasure Hoarders: Handyman",
+    "sourceId": 50107,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.treasure_hoarder_hydro_potioneer": {
+    "calculatorEnglish": "Hydro Potioneer",
+    "hash": "3798549400",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Treasure Hoarders: Hydro Potioneer",
+    "sourceId": 50104,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.treasure_hoarder_marksman": {
+    "calculatorEnglish": "Marksman",
+    "hash": "3413950232",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Treasure Hoarders: Marksman",
+    "sourceId": 50202,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.treasure_hoarder_pugilist": {
+    "calculatorEnglish": "Pugilist",
+    "hash": "557874744",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Treasure Hoarders: Pugilist",
+    "sourceId": 50601,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.treasure_hoarder_pyro_potioneer": {
+    "calculatorEnglish": "Pyro Potioneer",
+    "hash": "1087023936",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Treasure Hoarders: Pyro Potioneer",
+    "sourceId": 50103,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.treasure_hoarder_seaman": {
+    "calculatorEnglish": "Seaman",
+    "hash": "1603081168",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Treasure Hoarders: Seaman",
+    "sourceId": 50303,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.tupayos_aid": {
+    "calculatorEnglish": "Tupayo's Aid",
+    "hash": "957571839",
+    "sourceEnglish": "\"Tupayo's Aid\"",
+    "sourceId": 10445,
+    "sourceTable": "MonsterTitleExcelConfigData"
+  },
+  "enemy_name.tupus_lushness": {
+    "calculatorEnglish": "Tupu's Lushness",
+    "hash": "2153772895",
+    "sourceEnglish": "\"Tupu's Lushness\"",
+    "sourceId": 10466,
+    "sourceTable": "MonsterTitleExcelConfigData"
+  },
+  "enemy_name.vivianne_of_the_lake": {
+    "calculatorEnglish": "Vivianne of the Lake",
+    "hash": "331997863",
+    "sourceEnglish": "Vivianne of the Lake",
+    "sourceId": 10195,
+    "sourceTable": "MonsterTitleExcelConfigData"
+  },
+  "enemy_name.winged_warrior_skysoarer": {
+    "calculatorEnglish": "inged Warrior: Skysoarer",
+    "hash": "1303166880",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Winged Warrior: Skysoarer",
+    "sourceId": 55002,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "enemy_name.yumkasaurus": {
+    "calculatorEnglish": "Yumkasaur",
+    "hash": "1633214416",
+    "reviewNote": "Reviewed calculator alias/icon and enemy family against the game display-name record.",
+    "sourceEnglish": "Yumkasaurus",
+    "sourceId": 62202,
+    "sourceTable": "MonsterDescribeExcelConfigData"
+  },
+  "food_name.consomme_purete": {
+    "calculatorEnglish": "Consomme Purete",
+    "hash": "1407501780",
+    "sourceEnglish": "\"Consommé Purete\"",
+    "sourceId": 108603,
+    "sourceTable": "MaterialExcelConfigData"
+  },
+  "food_name.once_upon_a_time_in_mondstadt": {
+    "calculatorEnglish": "Once Upon a Time in Mondstadt",
+    "hash": "2313991356",
+    "sourceEnglish": "\"Once Upon a Time in Mondstadt\"",
+    "sourceId": 108058,
+    "sourceTable": "MaterialExcelConfigData"
+  },
+  "food_name.pile_em_up": {
+    "calculatorEnglish": "Pile 'Em Up",
+    "hash": "2836101492",
+    "sourceEnglish": "\"Pile 'Em Up\"",
+    "sourceId": 108056,
+    "sourceTable": "MaterialExcelConfigData"
+  },
+  "food_name.sweet_dream": {
+    "calculatorEnglish": "Sweet Dream",
+    "hash": "642407660",
+    "sourceEnglish": "\"Sweet Dream\"",
+    "sourceId": 108137,
+    "sourceTable": "MaterialExcelConfigData"
+  },
+  "talent_name.alyosha_hunters_precision": {
+    "calculatorEnglish": "Hunter's Precision",
+    "englishFragment": "Hunter's Precision",
+    "hash": "1128044914",
+    "koreanFragment": "사냥꾼의 조준",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Hunter's Precision Duration|{param6:F1}s"
+  },
+  "talent_name.arlecchino_cinders_alone_shall_nourish": {
+    "calculatorEnglish": "Cinders Alone Shall Nourish",
+    "hash": "1874328925",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "The Balemoon Alone May Know"
+  },
+  "talent_name.arlecchino_masque_of_the_red_death": {
+    "calculatorEnglish": "Masque of the Red Death",
+    "englishFragment": "Masque of the Red Death",
+    "hash": "396808670",
+    "koreanFragment": "붉은 죽음의 무도회",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Masque of the Red Death Increase|{param12:F2P}"
+  },
+  "talent_name.ayato_bloomwater_blades": {
+    "calculatorEnglish": "Bloomwater Blades",
+    "englishFragment": "Bloomwater Blades",
+    "hash": "993012864",
+    "koreanFragment": "수화검",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Unveils a garden of purity that silences the cacophony within.\\nWhile this space exists, Bloomwater Blades will constantly rain down and attack opponents within its AoE, dealing <color=#80C0FFFF>Hydro DMG</color> and increasing the Normal Attack DMG of characters within.\\n\\n<i>\"I can see them, you know. The ripples of your beating heart within this realm of still waters.\"</i>"
+  },
+  "talent_name.baal_musou_isshin": {
+    "calculatorEnglish": "Musou Isshin",
+    "englishFragment": "Musou Isshin",
+    "hash": "3070108131",
+    "koreanFragment": "몽상의 일심",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Musou Isshin Duration|{param18:F1}s"
+  },
+  "talent_name.chiori_tailor_made_2": {
+    "calculatorEnglish": "Tapestry",
+    "englishFragment": "Tapestry",
+    "hash": "3745151251",
+    "koreanFragment": "직조",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "#Gain different effects depending on the next action you take within a short duration after using <color=#FFD780FF>Fluttering Hasode</color>'s upward sweep. If you {LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} the Elemental Skill, you will trigger the Tapestry effect. If you {LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} your Normal Attack, the Tailoring effect will be triggered instead.\\n\\n<color=#FFD780FF>Tapestry</color>\\n· Switches to the next character in your roster.\\n· Grants all your party members \"Seize the Moment\": When your active party member's Normal Attacks, Charged Attacks, and Plunging Attacks hit a nearby opponent, \"Tamoto\" will execute a coordinated attack, dealing 100% of Fluttering Hasode's upward sweep DMG as <color=#FFE699FF>AoE Geo DMG</color> at the opponent's location. DMG dealt this way is considered Elemental Skill DMG.\\n· \"Seize the Moment\" lasts 8s, and 1 of \"Tamoto\"'s coordinated attack can be unleashed every 2s. 2 such coordinated attacks can occur per \"Seize the Moment\" effect duration.\\n\\n<color=#FFD780FF>Tailoring</color>\\n· Chiori gains <color=#FFE699FF>Geo infusion</color> for 5s.\\n\\nWhen on the field, if Chiori does not either {LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} her Elemental Skill or use a Normal Attack within a short time after using Fluttering Hasode's upward sweep, the Tailoring effect will be triggered by default."
+  },
+  "talent_name.chiori_tailor_made_3": {
+    "calculatorEnglish": "Tailoring",
+    "englishFragment": "Tailoring",
+    "hash": "3745151251",
+    "koreanFragment": "재단",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "#Gain different effects depending on the next action you take within a short duration after using <color=#FFD780FF>Fluttering Hasode</color>'s upward sweep. If you {LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} the Elemental Skill, you will trigger the Tapestry effect. If you {LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} your Normal Attack, the Tailoring effect will be triggered instead.\\n\\n<color=#FFD780FF>Tapestry</color>\\n· Switches to the next character in your roster.\\n· Grants all your party members \"Seize the Moment\": When your active party member's Normal Attacks, Charged Attacks, and Plunging Attacks hit a nearby opponent, \"Tamoto\" will execute a coordinated attack, dealing 100% of Fluttering Hasode's upward sweep DMG as <color=#FFE699FF>AoE Geo DMG</color> at the opponent's location. DMG dealt this way is considered Elemental Skill DMG.\\n· \"Seize the Moment\" lasts 8s, and 1 of \"Tamoto\"'s coordinated attack can be unleashed every 2s. 2 such coordinated attacks can occur per \"Seize the Moment\" effect duration.\\n\\n<color=#FFD780FF>Tailoring</color>\\n· Chiori gains <color=#FFE699FF>Geo infusion</color> for 5s.\\n\\nWhen on the field, if Chiori does not either {LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} her Elemental Skill or use a Normal Attack within a short time after using Fluttering Hasode's upward sweep, the Tailoring effect will be triggered by default."
+  },
+  "talent_name.clorinde_night_watch": {
+    "calculatorEnglish": "Night Watch",
+    "englishFragment": "Night Vigil",
+    "hash": "322812264",
+    "koreanFragment": "밤 순찰",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Preparing her pistolet, she enters the \"Night Vigil\" state, using steel and shot together. In this state, Clorinde's Normal Attacks will be transformed into \"Swift Hunt\" pistolet attacks, and the DMG dealt is converted into <color=#FFACFFFF>Electro DMG</color> that cannot be overridden by infusions, and she will be unable to use Charged Attacks. Using her Elemental Skill will transform it into \"Impale the Night\": Perform a lunging attack, dealing <color=#FFACFFFF>Electro DMG</color>. The DMG done through the aforementioned method is considered Normal Attack DMG.\\n\\n<color=#FFD780FF>Swift Hunt</color>\\n· When her Bond of Life is equal to or greater than 100% of her max HP: Performs a pistolet shot.\\n· When her Bond of Life is less than 100%, firing her pistolet will grant her Bond of Life, with the amount gained based on her max HP. The shots she fires can pierce opponents, and DMG dealt to opponents in their path is increased.\\n\\n<color=#FFD780FF>Impale the Night</color>\\nThe current percentage value of Clorinde's Bond of Life determines its effect:\\n· When the Bond of Life value is 0%, perform a normal lunging strike;\\n· When the Bond of Life value is less than 100% of her max HP, Clorinde is healed based on the Bond of Life value, and the AoE of the lunging attack and the DMG dealt is increased;\\n· When the value of the Bond of Life is equal to or greater than 100% of her max HP, use Impale the Night: Pact. The healing multiplier is increased, and the AoE and DMG dealt by the lunge is increased even further.\\n\\nIn addition, when Clorinde is in the Night Vigil state, healing effects other than Impale the Night will not take effect and will instead be converted into a Bond of Life that is a percentage of the healing that would have been received.\\n\\nClorinde will exit the \"Night Vigil\" state when she leaves the field.\\n\\n<color=#FFD780FF>Arkhe: Ousia</color>\\nPeriodically, when Clorinde's Swift Hunt shots strike opponents, she will summon a Surging Blade at the position hit that deals Ousia-aligned <color=#FFACFFFF>Electro DMG</color>.\\n\\n<i>Though the evil that lurked in the shadows of the night had been purged across thousands of years, a shadow that the light could not reach clouded human hearts.\\nEven now, the warning left by the Golden Hunter is etched into her memory: Those of the Night Vigil, carrying aloft lit candles against the blackness, have greater need still to remain vigilant. Be not corrupted by the cold dark.</i>"
+  },
+  "talent_name.durin_darkness_mode": {
+    "calculatorEnglish": "Principle of Darkness",
+    "englishFragment": "Principle of Darkness",
+    "hash": "3701741552",
+    "koreanFragment": "흑도",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Principle of Darkness: As the Stars Smolder"
+  },
+  "talent_name.faruzan_wind_bale": {
+    "calculatorEnglish": "Perfidious Wind's Bale",
+    "englishFragment": "Perfidious Wind's Bale",
+    "hash": "96902614",
+    "koreanFragment": "바람의 기만",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Perfidious Wind's Bale Duration|{param5:F1}s"
+  },
+  "talent_name.faruzan_wind_benefit": {
+    "calculatorEnglish": "Prayerful Wind's Benefit",
+    "englishFragment": "Prayerful Wind's Benefit",
+    "hash": "4125517079",
+    "koreanFragment": "바람의 선물",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Prayerful Wind's Benefit Duration|{param3:F1}s"
+  },
+  "talent_name.gorou_crunch": {
+    "calculatorEnglish": "Crunch",
+    "englishFragment": "Crunch",
+    "hash": "2595428727",
+    "koreanFragment": "분쇄",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "When <color=#FFD780FF>General's Glory</color> is in the \"Impregnable\" or \"Crunch\" states, it will also heal active characters within its AoE by 50% of Gorou's own DEF every 1.5s."
+  },
+  "talent_name.gorou_impregnable": {
+    "calculatorEnglish": "Impregnable",
+    "englishFragment": "Impregnable",
+    "hash": "2595428727",
+    "koreanFragment": "불락",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "When <color=#FFD780FF>General's Glory</color> is in the \"Impregnable\" or \"Crunch\" states, it will also heal active characters within its AoE by 50% of Gorou's own DEF every 1.5s."
+  },
+  "talent_name.gorou_standing_firm": {
+    "calculatorEnglish": "Standing Firm",
+    "englishFragment": "Standing Firm",
+    "hash": "622715351",
+    "koreanFragment": "견고",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "For 12s after using <color=#FFD780FF>Inuzaka All-Round Defense</color> or <color=#FFD780FF>Juuga: Forward Unto Victory</color>, increases the CRIT DMG of all nearby party members' <color=#FFE699FF>Geo DMG</color> based on the buff level of the skill's field at the time of use:\\n· \"Standing Firm\": +10%\\n· \"Impregnable\": +20%\\n· \"Crunch\": +40%\\n\\nThis effect cannot stack and will take reference from the last instance of the effect that is triggered."
+  },
+  "talent_name.haran_geppaku_futsu_2": {
+    "calculatorEnglish": "Rippling Upheaval",
+    "englishFragment": "Rippling Upheaval",
+    "hash": "1429852217",
+    "koreanFragment": "하란",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Obtain <color=#99FFFFFF>18%</color> All Elemental DMG Bonus. When other nearby party members use Elemental Skills, the character equipping this weapon will gain 1 Wavespike stack. Max 2 stacks. This effect can be triggered once every 0.3s. When the character equipping this weapon uses an Elemental Skill, all stacks of Wavespike will be consumed to gain Rippling Upheaval: each stack of Wavespike consumed will increase Normal Attack DMG by <color=#99FFFFFF>30%</color> for 8s."
+  },
+  "talent_name.imaginarium_theatre": {
+    "calculatorEnglish": "Imaginarium Theatre",
+    "hash": "3159231182",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Imaginarium Theater"
+  },
+  "talent_name.itto_royal_descent": {
+    "calculatorEnglish": "The Raging Oni King",
+    "hash": "3329627735",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Raging Oni King"
+  },
+  "talent_name.klee_hexerei_secret_rite_boom_badges": {
+    "calculatorEnglish": "Boom Badges",
+    "englishFragment": "Boom Badges",
+    "hash": "89398683",
+    "koreanFragment": "쾅쾅 훈장",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "After completing <color=#FFD780FF>Witch's Homework: Of Leaves That Spark</color>, Klee will become a <color=#FFD780FF>Hexerei</color> character. When the party includes at least 2 Hexerei characters, you will gain the <color=#FFD780FF>Hexerei: Secret Rite</color> effect, which enhances Hexerei characters.\\n\\n<color=#FFD780FF>Hexerei: Secret Rite</color>\\nWhen Klee deals DMG with Normal Attacks, Elemental Skills, or Elemental Bursts, she gains 1 Boom Badge that lasts 20s. Each type of attack can grant at most 1 Boom Badge this way, and each badge has its own independent timer. While Klee has 1/2/3 Boom Badges, her special Charged Attack Boom-Boom Strike deals 115%/130%/150% of its original DMG."
+  },
+  "talent_name.mavuika_points": {
+    "calculatorEnglish": "Fighting Spirit",
+    "englishFragment": "Fighting Spirit",
+    "hash": "173282431",
+    "koreanFragment": "전의",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Fighting Spirit Limit|{param9:I}"
+  },
+  "talent_name.mavuika_stance": {
+    "calculatorEnglish": "Ancient Name Unbound",
+    "englishFragment": "Ancient Name Unbound",
+    "hash": "1261804560",
+    "koreanFragment": "고대의 이름 해방",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Let the people's inner voices reach the divine throne in the heavens.\\n<color=#FFD780FF>Mavuika's Elemental Burst is not reliant on Energy, but instead, on \"Fighting Spirit.\"</color>\\n\\n<color=#FFD780FF>Fighting Spirit</color>\\nWhen Mavuika has at least 50% Fighting Spirit, she can consume it all to unleash her Elemental Burst.\\nMavuika can obtain Fighting Spirit via the following methods:\\n· When in combat, Nightsoul points consumed by nearby party members are converted to Fighting Spirit.\\n· When nearby party members' Normal Attacks hit opponents, Mavuika gains 1.5 Fighting Spirit. This can trigger once every 0.1s.\\n\\nAfter using this, Mavuika gains 10 Nightsoul points and enters the Nightsoul's Blessing state. Riding her Flamestrider high in the air, she uses a powerful Sunfell Slice against opponents on the ground, dealing Nightsoul-aligned <color=#FF9999FF>AoE Pyro DMG</color> and entering the \"Crucible of Death and Life\" state.\\n\\n<color=#FFD780FF>Crucible of Death and Life</color>\\nDuring this time, Mavuika's various actions will no longer consume Nightsoul points, and her interruption resistance is increased. Also, the DMG dealt by Sunfell Slice and \"Ancient Name Unbound\"'s Normal and Charged Attacks is increased based on the amount of Fighting Spirit she has when using the Elemental Burst.\\nCrucible of Death and Life will be canceled when Mavuika leaves the field.\\n\\n<i>\"—But this time, I want to break the cycle and free us from this fate for good.\"</i>"
+  },
+  "talent_name.mona_omen": {
+    "calculatorEnglish": "Omen",
+    "englishFragment": "Omen",
+    "hash": "3902310648",
+    "koreanFragment": "성이(星異)",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Mona summons the sparkling waves and creates a reflection of the starry sky, applying the Illusory Bubble status to opponents in a large AoE.\\n\\n<color=#FFD780FF>Illusory Bubble</color>\\nTraps opponents inside a pocket of destiny and also makes them <color=#80C0FFFF>Wet</color>. Renders weaker opponents immobile.\\nWhen an opponent affected by Illusory Bubble sustains DMG, it has the following effects:\\n·Applies an Omen to the opponent, which gives a DMG Bonus, also increasing the DMG of the attack that causes it.\\n·Removes the Illusory Bubble, dealing <color=#80C0FFFF>Hydro</color> DMG in the process.\\n\\n<color=#FFD780FF>Omen</color>\\nDuring its duration, increases DMG taken by opponents.\\n\\n<i>It was from the time that gods first traced the lights in the heavens with their eyes that the notion of \"fate\" was born.</i>"
+  },
+  "talent_name.mualani_byte_targets": {
+    "calculatorEnglish": "Marked as Prey",
+    "englishFragment": "Marked as Prey",
+    "hash": "1499271192",
+    "koreanFragment": "사냥감 표식",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Combining her mastery of speed and the waves and water, Mualani can surf anytime, anywhere.\\nAfter using this skill, Mualani will gain 60 Nightsoul points and enter the Nightsoul's Blessing state.\\n\\n<color=#FFD780FF>Nightsoul's Blessing: Mualani</color>\\nContinuously consume Nightsoul points. When they are depleted or when the skill is used again, Mualani's Nightsoul's Blessing will end. The state itself has the following traits:\\n·Mualani mounts her Sharky Surfboard, increasing Mualani's Movement SPD and interruption resistance. Mualani can move on water and liquid Phlogiston while this state is active, and she will take no DMG from the latter.\\n·Normal Attacks will be converted to Sharky's Bites, dealing Nightsoul-aligned <color=#80C0FFFF>Hydro DMG</color> based on Mualani's Max HP. Sharky's Bites can be used in mid-air. DMG dealt this way is considered Normal Attack DMG.\\n·When she makes contact with opponents in this state, Mualani applies \"Marked as Prey\" to them and gains 1 Wave Momentum stack. Max 3 stacks. 1 stack can be gained from the same opponent every 0.7s.\\n\\n<color=#FFD780FF>Wave Momentum and Marked as Prey</color>\\nWhen Mualani uses Sharky's Bite, her DMG dealt increases based on Wave Momentum stacks. When she has 3 stacks, Sharky's Bite will be converted to Sharky's Surging Bite, further increasing her DMG and removing all her stacks when hitting an opponent.\\nWhen Sharky's Bite hits an opponent Marked as Prey, that mark will be removed, and she will fire Shark Missiles at up to 5 nearby opponents Marked as Prey, dealing DMG to them equal to this Sharky's Bite instance and clearing their Marks. If more than 1 opponent is the target of Sharky's Bite and Shark Missiles, the DMG dealt will decrease, decreasing at most to 72% of the original DMG when 3 opponents are targeted.\\n\\n<i>First off, Sharky is a freshwater shark on top of being a surfboard. Second, it's not that it wants to eat for real, just that it definitely bites for real.</i>"
+  },
+  "talent_name.mualani_wave_momentum": {
+    "calculatorEnglish": "Wave Momentum",
+    "englishFragment": "Wave Momentum",
+    "hash": "478125390",
+    "koreanFragment": "파도 기세",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Wave Momentum DMG Bonus|{param2:F2P} Max HP/Stack"
+  },
+  "talent_name.odette_snow_swans_dream": {
+    "calculatorEnglish": "Snow Swan's Dream",
+    "englishFragment": "Snow Swan's Dream",
+    "hash": "1425962279",
+    "koreanFragment": "백조의 꿈",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Snow Swan's Dream Duration|{param4:F1}s"
+  },
+  "talent_name.ororon_spiritual_supersensee": {
+    "calculatorEnglish": "Spiritual Supersense",
+    "englishFragment": "Spiritual Supersense",
+    "hash": "3299158335",
+    "koreanFragment": "영적 초감각",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "After using his Elemental Burst, <color=#FFD780FF>Dark Voices Echo</color>, Ororon will obtain the Spiritual Supersense effect for 9s.\\n\\n<color=#FFD780FF>Spiritual Supersense</color>\\nGain 8% <color=#FFACFFFF>Electro DMG Bonus</color>.\\nAdditionally, during this time, every additional opponent hit by the Elemental Burst <color=#FFD780FF>Dark Voices Echo</color> or <color=#FFD780FF>Supersonic Oculus</color> will grant Ororon a further 8% <color=#FFACFFFF>Electro DMG Bonus</color>. The maximum that can be gained this way is 32% <color=#FFACFFFF>Electro DMG Bonus</color>."
+  },
+  "talent_name.sandrone_power_overdrive": {
+    "calculatorEnglish": "Power Overdrive",
+    "englishFragment": "Power Overdrive",
+    "hash": "1736937653",
+    "koreanFragment": "연산 과열",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "DMG When in Power Overdrive|{param7:F1P}"
+  },
+  "talent_name.shenhe_insight": {
+    "calculatorEnglish": "Insight",
+    "hash": "2316341393",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Insight"
+  },
+  "talent_name.shenhe_talisman_spirit": {
+    "calculatorEnglish": "The Talisman Spirit",
+    "hash": "1528802015",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Talisman Spirit"
+  },
+  "talent_name.skirk_havoc_extinction": {
+    "calculatorEnglish": "Havoc: Extinction",
+    "hash": "141324064",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Havoc: Extinction"
+  },
+  "talent_name.traveler_abundance_amulet": {
+    "calculatorEnglish": "Abundance Amulets",
+    "englishFragment": "Abundance Amulet",
+    "hash": "3572129910",
+    "koreanFragment": "풍요의 곡옥",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Abundance Amulet Duration|{param3:F1}s"
+  },
+  "talent_name.traveler_cryo_icepoint": {
+    "calculatorEnglish": "Icepoint",
+    "englishFragment": "Icepoint",
+    "hash": "836233595",
+    "koreanFragment": "응결의 칼날",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Draws new strength and power from their past travels: Every Elemental Type the Traveler has resonated with now grants an additional {LINK#N10050001}<color=#FFD780FF>enhancement effect</color>{/LINK}.\\n\\nAdditionally, when a nearby party member deals Stellar-Conduct or Stellar Swirl DMG, the Traveler gains 1 stack of \"Icepoint.\" 1 stack of Icepoint can be obtained in this way once every 2s, max 3 stacks. When the Traveler unleashes a Charged Attack at 3 stacks of Icepoint, all stacks are consumed to change the attack into a special <color=#FFD780FF>Charged Attack: Freezing Ice</color>.\\n\\n<color=#FFD780FF>Charged Attack: Freezing Ice</color>\\n· <color=#99FFFFFF>Cryo DMG</color> dealt is increased by 140% of the Traveler's ATK, and the Traveler also gains 2 stacks of {LINK#N10050002}<color=#FFD780FF>Frostglow</color>{/LINK}.\\n· <color=#FFD780FF>Charged Attack: Freezing Ice</color> can be unleashed once every 15s. Additionally, the DMG Bonus from the Ascension Talent \"Ever-Keen Frost\" does not apply to <color=#FFD780FF>Charged Attack: Freezing Ice</color>.\\n{LINK#N11500004}<color=#FFD780FF>Radiance: Stellar Glimmer{/LINK}</color>: DMG from <color=#FFD780FF>Charged Attack: Freezing Ice</color> is instead considered <color=#99FFFFFF>Cryo DMG</color> of the corresponding Stellar Glimmer reaction type."
+  },
+  "talent_name.traveler_suffusion": {
+    "calculatorEnglish": "Suffusion",
+    "englishFragment": "Suffusion",
+    "hash": "389454222",
+    "koreanFragment": "충만",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Suffusion HP Cost|{param5:F2P} Max HP"
+  },
+  "talent_name.varesa_fiery_passion": {
+    "calculatorEnglish": "Fiery Passion",
+    "englishFragment": "Fiery Passion",
+    "hash": "3194694134",
+    "koreanFragment": "열혈",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Fiery Passion Rush DMG|{param2:F1P}"
+  },
+  "talent_name.venti_windsunder_arrows": {
+    "calculatorEnglish": "Windsunder Arrows",
+    "englishFragment": "Windsunder Arrows",
+    "hash": "1737085742",
+    "koreanFragment": "폭풍 화살",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Hit opponents with Windsunder Arrows: #1#/%1%"
+  },
+  "talent_name.vodyanitsa_song_of_ages_past": {
+    "calculatorEnglish": "Song of Ages Past",
+    "englishFragment": "Song of Ages Past",
+    "hash": "3596675430",
+    "koreanFragment": "아득한 노래",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Song of Ages Past DMG Bonus|{param2:F1P}"
+  },
+  "talent_name.weapon_alley_hunter": {
+    "calculatorEnglish": "Urban Guerrilla",
+    "hash": "2308173099",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Oppidan Ambush"
+  },
+  "talent_name.weapon_angelos_heptades_2": {
+    "calculatorEnglish": "Pathfinder's Light",
+    "englishFragment": "Pathfinder's Light",
+    "hash": "1543879841",
+    "koreanFragment": "선도의 빛",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "ATK is increased by <color=#99FFFFFF>12%</color>. After the equipping character creates a Shield, they gain \"Pathfinder's Light\" for 20s: Increases your active party member's DMG by <color=#99FFFFFF>10%</color> for every 1,000 ATK the equipping character has, up to a maximum of <color=#99FFFFFF>26%</color>. Additionally, when the equipping character creates a Shield, they will also gain \"Guide's Contentment\": Restores <color=#99FFFFFF>14</color> Elemental Energy to the equipping character. The aforementioned effect can trigger once every 14s, and can also be triggered when any type of chest is opened outside of combat. The equipping character may trigger this effect even when they are an off-field.\\nHexerei: Secret Rite: When your own Hexerei character is off-field in the party, they will also gain 50% of the DMG increase from Pathfinder's Light."
+  },
+  "talent_name.weapon_azurelight": {
+    "calculatorEnglish": "White Mountain's Bounty",
+    "hash": "1741516147",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Whitehill's Bestowal"
+  },
+  "talent_name.weapon_beyond_the_chrysalis_winds_of_defiance": {
+    "calculatorEnglish": "Winds of Defiance",
+    "englishFragment": "Winds of Defiance",
+    "hash": "1731771889",
+    "koreanFragment": "반역의 바람",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Each time the equipping character uses their Elemental Skill or Elemental Burst, they gain one of the following three effects in sequence:\\nWinds of Devotion: Increases the equipping character's CRIT DMG by <color=#99FFFFFF>56%</color> for 10s;\\nWinds of Defiance: Increases Stellar Swirl reaction DMG dealt by the equipping character by <color=#99FFFFFF>36%</color> for 10s; and\\nWinds of Plenty: Regenerates <color=#99FFFFFF>5</color> Elemental Energy for the equipping character. Up to <color=#99FFFFFF>5</color> Elemental Energy can be regenerated in this way every 4s.\\nThe aforementioned effects are removed and the sequence is reset when the equipping character leaves the field."
+  },
+  "talent_name.weapon_beyond_the_chrysalis_winds_of_devotion": {
+    "calculatorEnglish": "Winds of Devotion",
+    "englishFragment": "Winds of Devotion",
+    "hash": "1731771889",
+    "koreanFragment": "충성의 바람",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Each time the equipping character uses their Elemental Skill or Elemental Burst, they gain one of the following three effects in sequence:\\nWinds of Devotion: Increases the equipping character's CRIT DMG by <color=#99FFFFFF>56%</color> for 10s;\\nWinds of Defiance: Increases Stellar Swirl reaction DMG dealt by the equipping character by <color=#99FFFFFF>36%</color> for 10s; and\\nWinds of Plenty: Regenerates <color=#99FFFFFF>5</color> Elemental Energy for the equipping character. Up to <color=#99FFFFFF>5</color> Elemental Energy can be regenerated in this way every 4s.\\nThe aforementioned effects are removed and the sequence is reset when the equipping character leaves the field."
+  },
+  "talent_name.weapon_disaster_and_remorse_irreparable": {
+    "calculatorEnglish": "Irreparable",
+    "englishFragment": "Irreparable",
+    "hash": "1529011561",
+    "koreanFragment": "치명상",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "After the equipping character uses an Elemental Skill, they gain \"Path of Conflict\" for 17s, as well as \"Unforgivable\" and \"Irreparable\" for 3s each. This effect can trigger once every 18s.\\nUnforgivable: Increases the equipping character's Normal Attack and Charged Attack DMG by <color=#99FFFFFF>60%</color>.\\nIrreparable: Increases the equipping character's Elemental Skill and Elemental Burst DMG by <color=#99FFFFFF>60%</color>.\\nWhile Path of Conflict is in effect, when the equipping character hits an opponent with a Normal Attack or Charged Attack, Irreparable's duration will be increased by 1s. When the equipping character hits an opponent with their Elemental Skill or Elemental Burst, Unforgivable's duration will be increased by 1s. Each of the above effects can be triggered once every 0.1s. When Path of Conflict ends or the equipping character leaves the field, both Unforgivable and Irreparable will be removed.\\nHexerei: Secret Rite: The above DMG boosts are increased by 75%."
+  },
+  "talent_name.weapon_disaster_and_remorse_unforgivable": {
+    "calculatorEnglish": "Unforgivable",
+    "englishFragment": "Unforgivable",
+    "hash": "1529011561",
+    "koreanFragment": "무자비",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "After the equipping character uses an Elemental Skill, they gain \"Path of Conflict\" for 17s, as well as \"Unforgivable\" and \"Irreparable\" for 3s each. This effect can trigger once every 18s.\\nUnforgivable: Increases the equipping character's Normal Attack and Charged Attack DMG by <color=#99FFFFFF>60%</color>.\\nIrreparable: Increases the equipping character's Elemental Skill and Elemental Burst DMG by <color=#99FFFFFF>60%</color>.\\nWhile Path of Conflict is in effect, when the equipping character hits an opponent with a Normal Attack or Charged Attack, Irreparable's duration will be increased by 1s. When the equipping character hits an opponent with their Elemental Skill or Elemental Burst, Unforgivable's duration will be increased by 1s. Each of the above effects can be triggered once every 0.1s. When Path of Conflict ends or the equipping character leaves the field, both Unforgivable and Irreparable will be removed.\\nHexerei: Secret Rite: The above DMG boosts are increased by 75%."
+  },
+  "talent_name.weapon_earthshaker": {
+    "calculatorEnglish": "Oath of the Verdant Path",
+    "hash": "2824611011",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Oath of Qhapaq Nan"
+  },
+  "talent_name.weapon_fading_twilight_1": {
+    "calculatorEnglish": "Evengleam",
+    "englishFragment": "Evengleam",
+    "hash": "3471843569",
+    "koreanFragment": "석양",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Has three states, Evengleam, Afterglow, and Dawnblaze, which increase DMG dealt by <color=#99FFFFFF>9%/15%/21%</color> respectively. When attacks hit opponents, this weapon will switch to the next state. This weapon can change states once every 7s. The character equipping this weapon can still trigger the state switch while not on the field."
+  },
+  "talent_name.weapon_fading_twilight_2": {
+    "calculatorEnglish": "Afterglow",
+    "englishFragment": "Afterglow",
+    "hash": "3471843569",
+    "koreanFragment": "유하",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Has three states, Evengleam, Afterglow, and Dawnblaze, which increase DMG dealt by <color=#99FFFFFF>9%/15%/21%</color> respectively. When attacks hit opponents, this weapon will switch to the next state. This weapon can change states once every 7s. The character equipping this weapon can still trigger the state switch while not on the field."
+  },
+  "talent_name.weapon_fading_twilight_3": {
+    "calculatorEnglish": "Dawnblaze",
+    "englishFragment": "Dawnblaze",
+    "hash": "3471843569",
+    "koreanFragment": "조휘",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Has three states, Evengleam, Afterglow, and Dawnblaze, which increase DMG dealt by <color=#99FFFFFF>9%/15%/21%</color> respectively. When attacks hit opponents, this weapon will switch to the next state. This weapon can change states once every 7s. The character equipping this weapon can still trigger the state switch while not on the field."
+  },
+  "talent_name.weapon_freedom_sworn": {
+    "calculatorEnglish": "Millennial Movement: Song of Resistance",
+    "englishFragment": "Millennial Movement: Song of Resistance",
+    "hash": "3922601201",
+    "koreanFragment": "천년의 대악장·투쟁의 노래",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "A part of the \"Millennial Movement\" that wanders amidst the winds. Increases DMG by <color=#99FFFFFF>15%</color>. When the character wielding this weapon triggers Elemental Reactions, they gain a Sigil of Rebellion. This effect can be triggered once every 0.5s and can be triggered even if said character is not on the field. When you possess 2 Sigils of Rebellion, all of them will be consumed and all nearby party members will obtain \"Millennial Movement: Song of Resistance\" for 12s. \"Millennial Movement: Song of Resistance\" increases Normal, Charged and Plunging Attack DMG by <color=#99FFFFFF>24%</color> and increases ATK by <color=#99FFFFFF>30%</color>. Once this effect is triggered, you will not gain Sigils of Rebellion for 20s. Of the many effects of the \"Millennial Movement,\" buffs of the same type will not stack."
+  },
+  "talent_name.weapon_hymn_of_the_maelstrom_hymn": {
+    "calculatorEnglish": "Vatsamonga's Vatic Vintage",
+    "englishFragment": "Vatsamonga's Vatic Vintage",
+    "hash": "1100487985",
+    "koreanFragment": "진실의 꿀술",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "Increases Healing Bonus by <color=#99FFFFFF>4%</color>.\\nWhen performing healing, the equipping character gains the \"Vatsamonga's Vatic Vintage\" effect, which increases Max HP by <color=#99FFFFFF>4%</color> as well as increases the currently active party member's ATK by <color=#99FFFFFF>0.4%</color> for every 1,000 Max HP the equipping character has over 40,000. A maximum of <color=#99FFFFFF>8%</color> ATK can be gained in this way. This effect lasts 10s, max 3 stacks.\\nWhen a nearby party member triggers a Frozen or Stellar Swirl reaction, the aforementioned Max HP and ATK boosts will be further increased by 75% for the next 5s.\\nThe aforementioned effects can still trigger even when the equipping character is not on the field."
+  },
+  "talent_name.weapon_lithic_axiome": {
+    "calculatorEnglish": "Lithic Axiom - Unity",
+    "hash": "1200415971",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Lithic Axiom: Unity"
+  },
+  "talent_name.weapon_new_bough_normal": {
+    "calculatorEnglish": "Verdant",
+    "englishFragment": "Verdant",
+    "hash": "1264508129",
+    "koreanFragment": "번성",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "When the equipping character hits the opponent with an attack within 12s after using the Elemental Skill, they gain the \"Verdant\" effect, which increases their ATK by <color=#99FFFFFF>8%</color> and their Elemental Mastery by <color=#99FFFFFF>40</color>. This effect lasts 6s and can trigger once every second. Max 3 stacks. The aforementioned effects can still trigger even when the equipping character is not on the field.\\nRadiance: Stellar Glimmer: The effect of \"Verdant\" is changed to: Increases ATK by <color=#99FFFFFF>12%</color> as well as Stellar Glimmer reaction DMG dealt by the equipping character by <color=#99FFFFFF>16%</color>."
+  },
+  "talent_name.weapon_scion_of_the_blazing_sun_2": {
+    "calculatorEnglish": "Heartsearer",
+    "englishFragment": "Heartsearer",
+    "hash": "596616433",
+    "koreanFragment": "일광 화상",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "After a Charged Attack hits an opponent, a Sunfire Arrow will descend upon the opponent hit, dealing <color=#99FFFFFF>60%</color> ATK as DMG, and applying the Heartsearer effect to the opponent damaged by said Arrow for 10s. Opponents affected by Heartsearer take <color=#99FFFFFF>28%</color> more Charged Attack DMG from the wielder. A Sunfire Arrow can be triggered once every 10s."
+  },
+  "talent_name.weapon_shattered_chains": {
+    "calculatorEnglish": "Feather-Flower Song",
+    "hash": "4131533283",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Flower-Feather Song"
+  },
+  "talent_name.weapon_song_of_broken_pines": {
+    "calculatorEnglish": "Millennial Movement: Banner-Hymn",
+    "englishFragment": "Millennial Movement: Banner-Hymn",
+    "hash": "3899169241",
+    "koreanFragment": "천년의 대악장·깃발의 노래",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "A part of the \"Millennial Movement\" that wanders amidst the winds. Increases ATK by <color=#99FFFFFF>32%</color>, and when Normal or Charged Attacks hit opponents, the character gains a Sigil of Whispers. This effect can be triggered once every 0.3s. When you possess 4 Sigils of Whispers, all of them will be consumed and all nearby party members will obtain the \"Millennial Movement: Banner-Hymn\" effect for 12s. \"Millennial Movement: Banner-Hymn\" increases Normal ATK SPD by <color=#99FFFFFF>24%</color> and increases ATK by <color=#99FFFFFF>40%</color>. Once this effect is triggered, you will not gain Sigils of Whispers for 20s. Of the many effects of the \"Millennial Movement,\" buffs of the same type will not stack."
+  },
+  "talent_name.weapon_twin_nephrite": {
+    "calculatorEnglish": "Guerilla Tactic",
+    "hash": "2254257499",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Guerilla Tactics"
+  },
+  "talent_name.weapon_vivid_notions_3_1": {
+    "calculatorEnglish": "Dawn's First Hue",
+    "englishFragment": "Dawn's First Hue",
+    "hash": "3357316545",
+    "koreanFragment": "아침놀빛",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "ATK is increased by <color=#99FFFFFF>56%</color>. When you use a Plunging Attack, you will gain the \"Dawn's First Hue\" effect: Plunging Attack CRIT DMG is increased by <color=#99FFFFFF>56%</color>. When you use an Elemental Skill or Burst, you will gain the \"Twilight's Splendor\" effect: Plunging Attack CRIT DMG is increased by <color=#99FFFFFF>80%</color>. The two effects above each last for 15s, and will be canceled 0.1s after the ground impact hits a target."
+  },
+  "talent_name.weapon_vivid_notions_3_2": {
+    "calculatorEnglish": "Twilight's Splendor",
+    "englishFragment": "Twilight's Splendor",
+    "hash": "3357316545",
+    "koreanFragment": "저녁놀빛",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "ATK is increased by <color=#99FFFFFF>56%</color>. When you use a Plunging Attack, you will gain the \"Dawn's First Hue\" effect: Plunging Attack CRIT DMG is increased by <color=#99FFFFFF>56%</color>. When you use an Elemental Skill or Burst, you will gain the \"Twilight's Splendor\" effect: Plunging Attack CRIT DMG is increased by <color=#99FFFFFF>80%</color>. The two effects above each last for 15s, and will be canceled 0.1s after the ground impact hits a target."
+  },
+  "talent_name.weapon_widsith_1": {
+    "calculatorEnglish": "Recitative",
+    "englishFragment": "Recitative",
+    "hash": "747993273",
+    "koreanFragment": "서창",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "When the character takes the field, they will gain a random theme song for 10s. This can only occur once every 30s. Recitative: ATK is increased by <color=#99FFFFFF>75%</color>. Aria: Increases all Elemental DMG by <color=#99FFFFFF>60%</color>. Interlude: Elemental Mastery is increased by <color=#99FFFFFF>300</color>."
+  },
+  "talent_name.weapon_widsith_2": {
+    "calculatorEnglish": "Aria",
+    "englishFragment": "Aria",
+    "hash": "747993273",
+    "koreanFragment": "영탄곡",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "When the character takes the field, they will gain a random theme song for 10s. This can only occur once every 30s. Recitative: ATK is increased by <color=#99FFFFFF>75%</color>. Aria: Increases all Elemental DMG by <color=#99FFFFFF>60%</color>. Interlude: Elemental Mastery is increased by <color=#99FFFFFF>300</color>."
+  },
+  "talent_name.weapon_widsith_3": {
+    "calculatorEnglish": "Interlude",
+    "englishFragment": "Interlude",
+    "hash": "747993273",
+    "koreanFragment": "간주곡",
+    "reviewNote": "Reviewed term in the named character or weapon mechanic; not a global word match.",
+    "sourceEnglish": "When the character takes the field, they will gain a random theme song for 10s. This can only occur once every 30s. Recitative: ATK is increased by <color=#99FFFFFF>75%</color>. Aria: Increases all Elemental DMG by <color=#99FFFFFF>60%</color>. Interlude: Elemental Mastery is increased by <color=#99FFFFFF>300</color>."
+  },
+  "talent_name.whisper_of_the_jinn": {
+    "calculatorEnglish": "Whisper of the Jinn",
+    "hash": "815912395",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Jinni's Whisper"
+  },
+  "talent_name.yanfei_scarlet_seal": {
+    "calculatorEnglish": "Scarlet Seals",
+    "hash": "3464158815",
+    "reviewNote": "Calculator uses an older English alias, plural form, or spelling; current game mechanic identity reviewed.",
+    "sourceEnglish": "Scarlet Seal"
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "description": "Calculator condition labels authored in Korean using official game terms where available. These combined labels are not verbatim game quotations. Exact aliases and reviewed fragments are tracked separately in official-name-overrides.json.",
+  "entries": {
+    "talent_name.albedo_silver_isotoma_buff": {
+      "english": "After Silver Isotoma (20s)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.albedo_solar_isotoma_buff": {
+      "english": "After Solar Isotoma (20s)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.all_devouring_narwhal_shadow": {
+      "english": "Shadow",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.angelos_heptades_atk": {
+      "english": "Angelos' Heptades (ATK)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.attack_infusion_priority": {
+      "english": "Infusion priority",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.automaton_invisible": {
+      "english": "Is invisible",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.automaton_stunned": {
+      "english": "Paralyzed",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.ayato_namisen": {
+      "english": "Namisen stacks",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.azhdaha_infusion_1": {
+      "english": "First infusion element",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.azhdaha_infusion_2": {
+      "english": "Second infusion element",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.baal_resolve_stacks": {
+      "english": "Resolve stacks",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.bathysmal_vishap_hatchling": {
+      "english": "Hatchling",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.bathysmal_vishap_large": {
+      "english": "Large",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.black_serpent_hits_shield": {
+      "english": "Hit player's shield",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.boss_begin_fight": {
+      "english": "Beginning of Fight",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.bossfight_phase": {
+      "english": "Fight phase",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.chongyun_frost_field": {
+      "english": "Within Chonghua Frost Field",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.desert_pavilion_mastery": {
+      "english": "Desert Pavilion (Total EM)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_horns_ignited": {
+      "english": "Flaming Horns",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_king_reviving": {
+      "english": "Reviving",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_molten_state": {
+      "english": "Molten Dragon",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_overburn_state": {
+      "english": "Overburn",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_queen_defeated": {
+      "english": "Queen Defeated",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_reaction_burning": {
+      "english": "Enemy is burning",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_recovering": {
+      "english": "Recoveweion",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_status": {
+      "english": "Element",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_summon_queen": {
+      "english": "Summmoning Queen",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_thunderous_rebuke": {
+      "english": "Electro Ward",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_variation": {
+      "english": "Enemy",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_weak_shot": {
+      "english": "Shot in weak spot",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.enemy_weakened": {
+      "english": "Weakened",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.eremite_enhanced": {
+      "english": "Enhanced state",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.eula_lightfall_stacks": {
+      "english": "Lightfall Sword energy stacks",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.fatiu_invisible": {
+      "english": "Invisible",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.fatiu_shield": {
+      "english": "Fatui Elemental Armor",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.field_generator_active": {
+      "english": "Gravity Reduction Field",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.fischl_electrocharged_buff": {
+      "english": "Electro-Charged / Lunar-Charged",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.fontemer_aberrant_shielded": {
+      "english": "Shielded",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.freminet_stalking_mode": {
+      "english": "Stalking mode",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.furina_fanfare_stacks": {
+      "english": "Fanfare Stacks",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.furina_hp_offers": {
+      "english": "Characters who \"offer\" HP",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.furina_pneuma": {
+      "english": "Arkhe: Pneuma",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.geovishap_counter": {
+      "english": "Counter Elemental Breath",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.heizou_declension_stacks": {
+      "english": "Declension stacks",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.icewind_suite_climax": {
+      "english": "Coppelia's Climax",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.ichcahuipillis_aegis": {
+      "english": "Arena: Moment of Trial",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.lyney_surplus_stacks": {
+      "english": "Prop Surplus stacks",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.mitachurl_shield": {
+      "english": "Frozen shield",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.mitya_detection_core_steady": {
+      "english": "Steady State",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.navia_bullets": {
+      "english": "Bullets striked",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.navia_shrapnel_charge": {
+      "english": "Crystal Shrapnel charge",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.nightsoul_blessing_state": {
+      "english": "Nightsoul's Blessing state",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.nilou_the_starry_skies_their_flowers_rain_1": {
+      "english": "The Starry Skies Their Flowers Rain (Hydro)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.nilou_the_starry_skies_their_flowers_rain_2": {
+      "english": "The Starry Skies Their Flowers Rain (Dendro)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.overseer_device_counterstrike_mode": {
+      "english": "Low Flow Momentum points",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.party_max_mastery": {
+      "english": "Party members Max EM",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.peak_patrol_song_def": {
+      "english": "Peak Patrol Song (DEF)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.polestar_included_hits": {
+      "english": "Polestar Field Included Hits",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.prune_witchseekers_vow_reaction": {
+      "english": "Hexerei: Secret Rite - Elemental Reaction",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.prune_witchseekers_vow_swirl": {
+      "english": "Hexerei: Secret Rite - Swirl Reaction",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.ps_network": {
+      "english": "PS Exclusive",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.radiance_stellarconduct": {
+      "english": "Radiance: Stellar-Conduct",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.radiance_stellarswirl": {
+      "english": "Radiance: Stellar Swirl",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.raiden_shield": {
+      "english": "Baleful Shadowlord",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.regisvine_shielded": {
+      "english": "Shielded",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.ruin_drake_infusion": {
+      "english": "Infused element",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.sara_tengu_juurai": {
+      "english": "Tengu Juurai",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.shenhe_spirit_field": {
+      "english": "Within The Talisman Spirit's Field",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.shenhe_spirit_seal_hold": {
+      "english": "Spirit Communion Seal (Hold)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.shenhe_spirit_seal_press": {
+      "english": "Spirit Communion Seal (Press)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.shouki_no_kami_shielded": {
+      "english": "Shielded",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.skirk_seven_phase_flash": {
+      "english": "Seven-Phase Flash mode",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.spiral_abyss_buff": {
+      "english": "Spiral Abyss Buff",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.stats_level_burst": {
+      "english": "Elemental Burst level",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.stats_level_skill": {
+      "english": "Elemental Skill level",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.stats_total_hp": {
+      "english": "Max HP",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.stellarswirl_vortex_triggers": {
+      "english": "Stellar Vortex Triggers",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.sucrose_small_wind_spirit": {
+      "english": "Small Wind Spirit",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.sunken_song_of_the_sands_hp": {
+      "english": "Sunken Song of the Sands (Max HP)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.traveler_clear_waters_full": {
+      "english": "Clear Waters (Max HP %)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.traveler_special_training": {
+      "english": "Skirk's Special Training",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.traveler_swordfighting_techniques": {
+      "english": "Swordfighting Techniques VIII",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.traveler_twin_aether": {
+      "english": "Male Traveler (Aether)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.vesna_windborne_sword_level": {
+      "english": "Windborne Sword Level",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_angelos_heptades_off_field_hexerei": {
+      "english": "Off-field Hexerei",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_breezeborne_refrain_points": {
+      "english": "Hymn of the Pure stacks / Thus Lied the Viper",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_deathmatch_1": {
+      "english": "Gladiator (at least 2 opponents nearby)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_deathmatch_2": {
+      "english": "Gladiator (less than 2 opponents nearby)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_exaiphanes_blade_resonated_elements": {
+      "english": "Elements the Traveler has resonated with",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_forged_by_the_golden_melody_active": {
+      "english": "Current 10s effect",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_forged_by_the_golden_melody_copied": {
+      "english": "Copied 12s effect",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_forged_by_the_golden_melody_stellarglimmer": {
+      "english": "Stellar Glimmer DMG",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_heretics_molten_blade_distance": {
+      "english": "Distance traveled during the previous second",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_hymn_of_the_maelstrom_holder_hp": {
+      "english": "Equipping character's Max HP",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_hymn_of_the_maelstrom_hymn_1": {
+      "english": "Vatsamonga's Vatic Vintage ×1",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_hymn_of_the_maelstrom_hymn_2": {
+      "english": "Vatsamonga's Vatic Vintage ×2",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_hymn_of_the_maelstrom_hymn_3": {
+      "english": "Vatsamonga's Vatic Vintage ×3",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_hymn_of_the_maelstrom_mode": {
+      "english": "Vatsamonga's Vatic Vintage effect",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_hymn_of_the_maelstrom_stacks": {
+      "english": "Vatsamonga's Vatic Vintage stacks",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_hymn_of_the_maelstrom_triumph": {
+      "english": "Vatsamonga's Vatic Vintage (+75%)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_hymn_of_the_maelstrom_triumph_1": {
+      "english": "Vatsamonga's Vatic Vintage ×1 (+75%)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_hymn_of_the_maelstrom_triumph_2": {
+      "english": "Vatsamonga's Vatic Vintage ×2 (+75%)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_hymn_of_the_maelstrom_triumph_3": {
+      "english": "Vatsamonga's Vatic Vintage ×3 (+75%)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_lithic_axiome_liyue": {
+      "english": "Current character is from Liyue",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_new_bough_mode": {
+      "english": "Verdant mode",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_new_bough_stacks": {
+      "english": "Verdant stacks",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_royal_avg_crit_rate": {
+      "english": "Average Crit Rate bonus",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_talent_unknown": {
+      "english": "???",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_talking_stick_1": {
+      "english": "The Silver Tongue (ATK)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_talking_stick_2": {
+      "english": "The Silver Tongue (DMG Bonus)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_the_first_great_magic_2": {
+      "english": "Gimmick stacks",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_the_first_great_magic_3": {
+      "english": "Theatrics stacks",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_widsith_avg": {
+      "english": "Rough average",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_wolf_fang_2": {
+      "english": "Northwind Wolf  (Skill)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.weapon_wolf_fang_3": {
+      "english": "Northwind Wolf  (Burst)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.whisper_of_the_jinn_mastery": {
+      "english": "Whisper of the Jinn (Total EM)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.wriothesley_c1_luster_vaulting_fist_hits": {
+      "english": "Luster: Vaulting Fist attack hits an opponent",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.wriothesley_c1_repelling_fist_5_hits": {
+      "english": "Fifth attack of Repelling Fist enhanced by Chilling Penalty hits an opponent",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.wriothesley_redemption_for_the_suffering_2": {
+      "english": "Redeem Those Who Suffer (On-field)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.wriothesley_redemption_for_the_suffering_3": {
+      "english": "Redeem Those Who Suffer (Off-field)",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.xilonen_samplers": {
+      "english": "Source Samples activated",
+      "method": "authored-calculator-condition-label"
+    },
+    "talent_name.zibai_lunar_phase_shift": {
+      "english": "Lunar Phase Shift mode",
+      "method": "authored-calculator-condition-label"
+    }
+  },
+  "sourceCommit": "a311cd77d7dafbd2bedc7d3cac4e986c6125b586"
+}

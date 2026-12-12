@@ -1,5 +1,7 @@
 # 검증 기록
 
+MANOR 인터페이스·한국어 업데이트의 최신 로컬 검증은 [별도 업데이트 기록](MANOR_KOREAN_RELEASE.md)에 있다. 아래는 최초 GitHub Pages 이식판의 검증 기록이다.
+
 검증일: 2026-12-12. 기반: `EugW/calculator` 커밋 `6080b3ea1764cbd0e8e6d20fbaa23ded89d35ce4`.
 
 ## 자동 검사
