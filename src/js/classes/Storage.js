@@ -30,36 +30,40 @@ export class Storage {
     }
 
     loadBackup(backup, opts) {
-        if (!backup) return;
-
+        // Revalidate here as callers may construct a Backup directly.
+        const validated = Backup.fromData(backup?.data);
+        if (!validated) return false;
         opts = Object.assign({}, opts);
 
-        this.char.fromBackup(backup.getChars(), opts.addChars);
-        this.rotation.fromBackup(backup.getRotations(), opts.addRotations);
+        const chars = validated.getChars();
+        const rotations = validated.getRotations();
+        const artifacts = validated.getArtifacts();
+        const targets = [
+            [chars, this.char], [rotations, this.rotation], [artifacts, this.artifacts],
+        ];
+        if (targets.some(([items, target]) => items !== undefined && target.error)) return false;
 
-        // FIXME
-        let artifacts = backup.getArtifacts();
-        if (artifacts) {
-            let storage = this.app.storage.artifacts;
-
-            if (!opts.addArts) {
-                storage.clear();
-            }
-
-            let toAdd = [];
-            for (const item of artifacts) {
-                let art = Artifact.deserialize( Serializer.unpack(item.data) );
-                if (art) {
+        // Decode and prepare all artifacts before touching any existing saves.
+        let toAdd;
+        if (artifacts !== undefined) {
+            toAdd = [];
+            try {
+                for (const item of artifacts) {
+                    const input = Serializer.unpack(item.data);
+                    const art = Artifact.deserialize(input);
+                    if (!art || input.length) return false;
                     art.setLocked(item.locked);
                     art.setGroups(item.group);
                     toAdd.push(art);
                 }
+            } catch {
+                return false;
             }
-
-            storage.addArtifacts(toAdd);
-            this.app.refresh();
         }
 
-        return 1;
+        if (chars !== undefined) this.char.fromBackup(chars, opts.addChars);
+        if (rotations !== undefined) this.rotation.fromBackup(rotations, opts.addRotations);
+        if (toAdd !== undefined) this.artifacts.addArtifacts(toAdd, !opts.addArts);
+        return true;
     }
 }

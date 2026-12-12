@@ -637,14 +637,18 @@ export class Artifact {
 
     static fromGood(data) {
         if (!data || typeof data !== 'object' || Array.isArray(data)) return null;
+        if (typeof data.setKey !== 'string' || typeof data.slotKey !== 'string' || typeof data.mainStatKey !== 'string') return null;
         let setName = DB.Artifacts.Sets.getKeyIdGood(data.setKey);
+        if (typeof setName !== 'string') return null;
         let setData = DB.Artifacts.Sets.get(setName);
         if (!setData) return null;
 
+        if (!DB.Artifacts.Slots.getKeys().includes(data.slotKey)) return null;
         let slotData = DB.Artifacts.Slots.get(data.slotKey);
         if (!slotData) return null;
 
         let mainStat = DB.Artifacts.Mainstats.getKeyIdGood(data.mainStatKey);
+        if (typeof mainStat !== 'string') return null;
         let mainData = DB.Artifacts.Mainstats.get(mainStat);
         if (!mainData) return null;
 
@@ -653,12 +657,15 @@ export class Artifact {
         if (!Number.isInteger(data.rarity) || data.rarity < setData.minRarity || data.rarity > setData.maxRarity) return null;
 
         let rarityData = DB.Artifacts.Rarity[data.rarity - 1];
-        if (!Number.isInteger(data.level) || data.level < 0 || data.level > rarityData.maxLevel) return null;
+        if (!rarityData || !Number.isInteger(data.level) || data.level < 0 || data.level > rarityData.maxLevel) return null;
+
+        if (!Array.isArray(data.substats)) return null;
+        if (data.rarity === 5 && data.unactivatedSubstats !== undefined && !Array.isArray(data.unactivatedSubstats)) return null;
 
         let result = new Artifact(data.rarity, data.level, data.slotKey, setName, mainStat);
         const initialValues = {};
 
-        let activeSubstats = Array.isArray(data.substats) ? data.substats : [];
+        let activeSubstats = data.substats;
         // Only a 5★ can hold an unactivated line; lower rarities never expose one.
         let inactiveSubstats = data.rarity === 5 && Array.isArray(data.unactivatedSubstats) ? data.unactivatedSubstats : [];
 
@@ -666,11 +673,9 @@ export class Artifact {
             if (activeSubstats.length > 4) return null;
 
             for (const item of activeSubstats) {
-                if (!item || !item.key) {
-                    continue;
-                }
+                if (!item || typeof item !== 'object' || Array.isArray(item) || typeof item.key !== 'string') return null;
                 let subStat = DB.Artifacts.Substats.getKeyIdGood(item.key);
-                if (!subStat) return null;
+                if (typeof subStat !== 'string' || !DB.Artifacts.Substats.get(subStat) || subStat === mainStat) return null;
 
                 let value = item.value ?? item.initialValue;
                 if (!Number.isFinite(value) || value <= 0) return null;
@@ -685,12 +690,10 @@ export class Artifact {
             if (activeSubstats.length + inactiveSubstats.length > 4) return null;
 
             for (const item of inactiveSubstats) {
-                if (!item || !item.key) {
-                    continue;
-                }
+                if (!item || typeof item !== 'object' || Array.isArray(item) || typeof item.key !== 'string') return null;
 
                 let subStat = DB.Artifacts.Substats.getKeyIdGood(item.key);
-                if (!subStat) return null;
+                if (typeof subStat !== 'string' || !DB.Artifacts.Substats.get(subStat) || subStat === mainStat) return null;
 
                 let value = item.initialValue ?? item.value;
                 if (!Number.isFinite(value) || value <= 0) return null;

@@ -1,3 +1,4 @@
+import { Artifact } from "./Artifact";
 import { CalcSet } from "./CalcSet";
 import { Rotation } from "./Rotation";
 import { Serializer } from "./Serializer";
@@ -17,15 +18,15 @@ export class Backup {
     }
 
     getChars() {
-        return this.data.chars || [];
+        return this.data.chars;
     }
 
     getArtifacts() {
-        return this.data.artifacts || [];
+        return this.data.artifacts;
     }
 
     getRotations() {
-        return this.data.rotations || [];
+        return this.data.rotations;
     }
 
     stringify() {
@@ -90,91 +91,56 @@ export class Backup {
     }
 
     static fromString(string) {
-        let data;
+        try {
+            return Backup.fromData(JSON.parse(string));
+        } catch {
+            return null;
+        }
+    }
+
+    // Validate every supplied collection before a restore can modify storage.
+    // An omitted collection means "leave unchanged"; [] explicitly means empty.
+    static fromData(data) {
+        if (!data || typeof data !== 'object' || Array.isArray(data) || data.version !== 1) {
+            return null;
+        }
+        const sections = ['chars', 'artifacts', 'rotations'];
+        if (!sections.some(name => Object.prototype.hasOwnProperty.call(data, name))) return null;
+
+        const result = {version: 1};
+        const modified = Number(data.lastModified);
+        if (Number.isFinite(modified) && modified >= 0) result.lastModified = modified;
 
         try {
-            data = JSON.parse(string);
-        } catch(e) {
-            return null;
-        }
+            for (const name of sections) {
+                if (!Object.prototype.hasOwnProperty.call(data, name)) continue;
+                if (!Array.isArray(data[name])) return null;
+                result[name] = [];
 
-        if (typeof data !== 'object') {
-            return null;
-        }
+                for (const item of data[name]) {
+                    if (!item || typeof item !== 'object' || Array.isArray(item) ||
+                        typeof item.data !== 'string' || !/^[A-Za-z\x00]+$/.test(item.data)) return null;
 
-        let result = {};
+                    const input = Serializer.unpack(item.data);
+                    if (!input?.length) return null;
+                    const type = name === 'chars' ? CalcSet : name === 'artifacts' ? Artifact : Rotation;
+                    const decoded = type.deserialize(input);
+                    if (!decoded || input.length) return null;
 
-        if (data.version == 1) {
-            result.version = 1;
-            result.lastModified = parseInt(data.lastModified);
-
-            if (data.chars && Array.isArray(data.chars)) {
-                let chars = [];
-
-                for (const item of data.chars) {
-                    if (typeof item !== 'object') {
-                        return null;
+                    if (name === 'artifacts') {
+                        result[name].push(StorageItemArtifacts.getValidData(item));
+                    } else {
+                        const normalized = {title: String(item.title || ''), data: item.data};
+                        if (name === 'rotations' && (typeof item.icon === 'string' || typeof item.icon === 'number')) {
+                            normalized.icon = item.icon;
+                        }
+                        result[name].push(normalized);
                     }
-
-                    let set = CalcSet.deserialize( Serializer.unpack(item.data) );
-                    if (set) {
-                        chars.push({
-                            title: '' + (item.title || ''),
-                            data: item.data,
-                        });
-                    }
-                }
-
-                if (chars.length) {
-                    result.chars = chars;
                 }
             }
-
-            if (data.artifacts && Array.isArray(data.artifacts)) {
-                let artifacts = [];
-
-                for (const item of data.artifacts) {
-                    if (typeof item !== 'object') {
-                        return null;
-                    }
-
-                    let validItem = StorageItemArtifacts.getValidData(item);
-                    if (validItem) {
-                        artifacts.push(validItem);
-                    }
-                }
-
-                if (artifacts.length) {
-                    result.artifacts = artifacts;
-                }
-            }
-
-            if (data.rotations && Array.isArray(data.rotations)) {
-                let rotations = [];
-
-                for (const item of data.rotations) {
-                    if (typeof item !== 'object') {
-                        return null;
-                    }
-
-                    let rotation = Rotation.deserialize( Serializer.unpack(item.data) );
-                    if (rotation) {
-                        rotations.push({
-                            title: ''+ (item.title || ''),
-                            icon: item.icon,
-                            data: item.data,
-                        });
-                    }
-                }
-
-                if (rotations.length) {
-                    result.rotations = rotations;
-                }
-            }
-        } else {
+        } catch {
             return null;
         }
-
         return new Backup(result);
     }
 }
