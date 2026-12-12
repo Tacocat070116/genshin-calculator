@@ -19,6 +19,7 @@ module.exports = (env, argv) => {
             path: path.resolve(__dirname, 'dist'),
             filename: 'js/[name].js',
             chunkFilename: 'js/[id]_[chunkhash].js',
+            publicPath: 'auto',
             clean: true,
         },
         // Persistent cache: restarts and watch rebuilds reuse module results
@@ -42,7 +43,7 @@ module.exports = (env, argv) => {
                 scriptLoading: 'blocking',
                 hash: true,
                 inject: false,
-                title: 'Genshin Impact Calculator',
+                title: '원신 성유물 계산기 · Tacocat',
                 template: 'src/index.ejs',
                 templateParameters: {
                     'version': pkg.version,
@@ -57,7 +58,10 @@ module.exports = (env, argv) => {
                     {from: path.resolve(__dirname, 'src/help/'), to: "help/"},
                     {from: path.resolve(__dirname, 'src/js/lang/'), to: "js/lang/"},
                     {from: path.resolve(__dirname, 'src/robots.txt'), to: "robots.txt"},
-                    {from: path.resolve(__dirname, 'src/sitemap.xml'), to: "sitemap.xml"},
+                    {from: path.resolve(__dirname, 'src/.nojekyll'), to: ".nojekyll", toType: 'file'},
+                    {from: path.resolve(__dirname, 'LICENSE'), to: "LICENSE.txt"},
+                    {from: path.resolve(__dirname, 'THIRD_PARTY_NOTICES.md'), to: "THIRD_PARTY_NOTICES.txt"},
+                    {from: path.resolve(__dirname, 'examples/'), to: "examples/"},
                 ],
             }),
         ],
