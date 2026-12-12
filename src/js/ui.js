@@ -72,13 +72,11 @@ import { Sync } from './ui/Components/Sync.jsx';
 import { WeaponSuggestTab } from './ui/Tab/WeaponSuggest';
 import { WeaponTab } from './ui/Tab/Weapon';
 import { GoodImportModal } from './ui/Modal/GoodImport.jsx';
-import { PresetTab } from './ui/Tab/Preset.jsx';
 window.UI = {
     Layout: new Layout(),
     Lang: new Lang(),
 
     // main views
-    PresetTab: new PresetTab(),
     ShareTab: new ShareTab(),
     WeaponSuggestTab: new WeaponSuggestTab(),
     ArtifactSetTab: new ArtifactSetTab(),
