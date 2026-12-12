@@ -42,7 +42,7 @@ stat;dmg_geo_base;Базовый Гео урон;Base Geo DMG
 stat;dmg_hydro_base;Базовый Гидро урон;Base Hydro DMG
 stat;dmg_pyro_base;Базовый Пиро урон;Base Pyro DMG
 stat;dmg_phys_base;Базовый Физ. урон;Base Phys. DMG
-stat;dmg_dendro_base;Базовый Дендро урон;Base Hydro DMG
+stat;dmg_dendro_base;Базовый Дендро урон;Base Dendro DMG
 
 stat;atk_speed_normal;Скорость обычной атаки;Normal Attack Speed
 stat;atk_speed_charged;Скорость заряженной атаки;Charged Attack Speed

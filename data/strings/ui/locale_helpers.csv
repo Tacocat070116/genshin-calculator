@@ -1,0 +1,15 @@
+category;name;rus;eng
+locale_helper;auto;Авто;Auto
+locale_helper;error;Ошибка;Error
+locale_helper;unknown_action;Неизвестное действие;Unknown action
+locale_helper;source_upstream;EugW / калькулятор;EugW / calculator
+locale_helper;source_original;ASPirine / исходный код;ASPirine / source
+locale_helper;license;Лицензия MIT;MIT License
+locale_helper;third_party;Сторонние компоненты;Third-party notices
+locale_helper;technical_details;Технические подробности;Technical details
+optimizer_error;failed;Не удалось завершить оптимизацию. Проверьте настройки и повторите попытку.;Optimization could not be completed. Check the settings and try again.
+optimizer_error;webgpu;WebGPU недоступен. Используйте оптимизацию на CPU или браузер и устройство с поддержкой WebGPU.;WebGPU is unavailable. Use CPU optimization or a browser and device that support WebGPU.
+optimizer_error;gpu_prepare;Не удалось подготовить расчёт на GPU. Повторите попытку или используйте оптимизацию на CPU.;The GPU calculation could not be prepared. Try again or use CPU optimization.
+optimizer_error;worker;Ошибка вычислительного процесса. Повторите попытку.;A calculation worker failed. Try again.
+optimizer_error;worker_start;Не удалось запустить вычислительный процесс. Перезагрузите страницу и повторите попытку.;A calculation worker could not start. Reload the page and try again.
+optimizer_error;invalid_result;Вычислительный процесс вернул недопустимые данные. Результаты этой попытки не используются.;A calculation worker returned invalid data. Results from this attempt are not used.
