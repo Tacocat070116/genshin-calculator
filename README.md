@@ -2,6 +2,10 @@
 
 ASPirine 원작과 **EugW/calculator의 유지보수 후속판**을 기반으로 한 독립 GitHub Pages 포크입니다. 원작과 같은 계산 화면과 계산 엔진을 사용하면서, 원작 5.8 이후에 추가된 계산 정의를 이어받았습니다.
 
+계산기: [원신 성유물 계산기 · Tacocat](https://tacocat070116.github.io/genshin-calculator/)
+
+한국어 안내: [처음 사용하는 방법과 데이터 가져오기](https://tacocat070116.github.io/genshin-calculator/help/kor/getting-started.html)
+
 저장소: [Tacocat070116/genshin-calculator](https://github.com/Tacocat070116/genshin-calculator)
 
 이 저장소는 HoYoverse 공식 서비스가 아닙니다. 원본 및 후속 개발자의 저작권·MIT 라이선스는 그대로 보존합니다.
