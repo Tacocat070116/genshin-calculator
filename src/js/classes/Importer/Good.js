@@ -12,7 +12,7 @@ export class ImporterGood {
         let errorsCnt = 0;
         let successCnt = 0;
         let items = [];
-        let hashes = {};
+        let hashes = new Set();
 
         try {
             json = JSON.parse(text);
@@ -20,7 +20,7 @@ export class ImporterGood {
             return {code: CODES.ERROR_INVALID_FILE};
         }
 
-        if (!json || typeof json !== 'object' || json.format !== 'GOOD') {
+        if (!json || typeof json !== 'object' || Array.isArray(json) || json.format !== 'GOOD') {
             return {code: CODES.ERROR_INVALID_FORMAT};
         }
 
@@ -30,16 +30,22 @@ export class ImporterGood {
 
         for (const item of json.artifacts) {
             let art;
-            try { art = Artifact.fromGood(item); } catch (error) { art = null; }
-            if (art) {
-                let hash = art.getCanonicalHash();
-                if (hash && !hashes[hash]) {
-                    hashes[hash] = 1;
-                    ++successCnt;
-                    items.push(art);
-                }
-            } else {
+            let hash;
+            try {
+                art = Artifact.fromGood(item);
+                hash = art ? art.getCanonicalHash() : null;
+            } catch (error) {
+                // A malformed record must not discard the rest of the inventory.
+                art = null;
+            }
+            if (!art || !hash) {
                 ++errorsCnt;
+                continue;
+            }
+            if (!hashes.has(hash)) {
+                hashes.add(hash);
+                ++successCnt;
+                items.push(art);
             }
         }
 
@@ -57,6 +63,7 @@ export class ImporterGood {
         let result = {
             format: "GOOD",
             version: 3,
+            source: "Tacocat Genshin Calculator",
             artifacts: [],
         };
 
