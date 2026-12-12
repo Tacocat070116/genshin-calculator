@@ -553,7 +553,7 @@ function getMaxDepth(items) {
 }
 
 function RotationAction(props) {
-    let title = 'Unknown action';
+    let title = lang.get('locale_helper.unknown_action');
     if (props.item.action === 'disable_artifacts') {
         title = lang.get('rotation_view.add_artifacts_disable_all');
     }
