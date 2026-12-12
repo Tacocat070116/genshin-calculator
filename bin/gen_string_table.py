@@ -51,7 +51,6 @@ for pack in packs:
     origins = {}
 
     for filename in files:
-        print(filename)
         with open(filename, encoding='utf-8') as csvfile:
             csv_file = csv.DictReader(
                 csvfile,
@@ -102,3 +101,4 @@ for pack in packs:
         f.write('window.lang_strings = ')
         f.write(json.dumps(result[lang], sort_keys=True, indent=1, ensure_ascii=False))
         f.close()
+    print(f"Generated {pack['name']} strings: {len(files)} CSV files, {len(items)} entries, {len(langs)} languages")
