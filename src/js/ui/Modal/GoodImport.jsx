@@ -15,6 +15,31 @@ import { Dropdown } from "../Components/Inputs/Dropdown";
 
 let lang = new Lang();
 
+const IMPORT_MESSAGES = {
+    eng: {
+        skipped: 'Skipped (unsupported or invalid)',
+        partial: 'Some artifacts were skipped. Unsupported sets or invalid values cannot be used in calculations.',
+        empty: 'No usable artifacts were found in this file.',
+        missingDisabled: 'Removing missing items is unavailable when some imported artifacts were skipped.',
+    },
+    rus: {
+        skipped: 'Пропущено (неподдерживаемые или ошибочные)',
+        partial: 'Некоторые артефакты пропущены. Неподдерживаемые наборы и ошибочные значения не используются в расчётах.',
+        empty: 'В файле нет артефактов, доступных для импорта.',
+        missingDisabled: 'Удаление отсутствующих предметов недоступно, если часть артефактов пропущена.',
+    },
+    kor: {
+        skipped: '제외된 항목 (미지원·오류)',
+        partial: '일부 성유물을 제외했어요. 지원하지 않는 세트나 잘못된 수치는 계산에 반영되지 않아요.',
+        empty: '이 파일에 가져올 수 있는 성유물이 없어요.',
+        missingDisabled: '제외된 성유물이 있어 기존 목록에서 누락된 항목을 삭제할 수 없어요.',
+    },
+};
+
+function importMessage(key) {
+    return (IMPORT_MESSAGES[lang.getLang()] || IMPORT_MESSAGES.eng)[key];
+}
+
 export { prepareGoodImportAdded };
 
 export class GoodImportModal extends Modal {
@@ -42,6 +67,10 @@ export class GoodImportComponent extends React.Component {
             applyLocks: false,
             groupNames: [""],
             manualGroupName: "",
+            goodText: "",
+            statusText: "",
+            count: "-",
+            skippedCount: 0,
         };
 
         this.resetItems();
@@ -52,6 +81,12 @@ export class GoodImportComponent extends React.Component {
 
         this.setState({
             isVisible: true,
+            goodText: "",
+            statusText: "",
+            count: "-",
+            canImport: false,
+            skippedCount: 0,
+            actionMissing: false,
         });
     }
 
@@ -60,12 +95,17 @@ export class GoodImportComponent extends React.Component {
     }
 
     handleSelectFile(e) {
-        let file = e.target.files[0];
+        let input = e.target;
+        let file = input.files[0];
+        if (!file) return;
+
         let reader = new FileReader();
         reader.onload = () => {
+            this.setState({goodText: reader.result});
             this.processText(reader.result);
-            e.target.value = null;
+            input.value = null;
         };
+        reader.onerror = () => this.processText('');
         reader.readAsText(file);
     }
 
@@ -83,7 +123,7 @@ export class GoodImportComponent extends React.Component {
     }
 
     handleActionMissing(value) {
-        this.setState({actionMissing: value});
+        this.setState({actionMissing: this.state.skippedCount ? false : value});
     }
 
     handleApplyLocks(value) {
@@ -129,7 +169,7 @@ export class GoodImportComponent extends React.Component {
             this.props.storage.addArtifacts(this.items.added);
         }
 
-        if (this.state.actionMissing) {
+        if (this.state.actionMissing && !this.state.skippedCount) {
             for (let artifact of this.items.missing) {
                 this.props.storage.deleteByHash(artifact.getHash());
             }
@@ -149,6 +189,8 @@ export class GoodImportComponent extends React.Component {
                 count: "-",
                 canImport: false,
                 statusText: lang.get('good_import.status_error_' + result.code),
+                skippedCount: 0,
+                actionMissing: false,
             });
         } else {
             this.refreshItemsList(result);
@@ -156,11 +198,6 @@ export class GoodImportComponent extends React.Component {
     }
 
     resetItems() {
-        this.state.goodText = "";
-        this.state.statusText = "";
-        this.state.count = "-";
-        this.state.canImport = false;
-
         this.items = {
             added: [],
             updated: [],
@@ -171,11 +208,17 @@ export class GoodImportComponent extends React.Component {
 
     refreshItemsList(result) {
         this.items = planArtifactImport(this.props.storage.listArtifacts(), result.items);
+        let skippedCount = result.counts.errors;
+        let statusText = result.items.length
+            ? (skippedCount ? importMessage('partial') : lang.get('good_import.status_error_0'))
+            : importMessage('empty');
 
         this.setState({
             count: result.items.length,
-            canImport: true,
-            statusText: lang.get('good_import.status_error_0'),
+            canImport: result.items.length > 0,
+            statusText: statusText,
+            skippedCount: skippedCount,
+            actionMissing: skippedCount ? false : this.state.actionMissing,
         });
     }
 
@@ -235,6 +278,11 @@ export class GoodImportComponent extends React.Component {
                     </div>
 
                     <div className="gi-good-result-line">
+                        <div className="title">{importMessage('skipped')}</div>
+                        <div className="value">{this.state.skippedCount}</div>
+                    </div>
+
+                    <div className="gi-good-result-line">
                         <div className="title">{lang.get('good_import.import_added')}</div>
                         <div className="value">{this.items.added.length}</div>
                         <div className="full">
@@ -287,11 +335,11 @@ export class GoodImportComponent extends React.Component {
                         <div className="title">{lang.get('good_import.import_missing')}</div>
                         <div className="value">{this.items.missing.length}</div>
                         <div className="full">
-                            <Checkbox
+                            {this.state.skippedCount ? <div>{importMessage('missingDisabled')}</div> : <Checkbox
                                 title={lang.get('good_import.action_missing')}
                                 checked={this.state.actionMissing}
                                 onChange={(checked) => this.handleActionMissing(checked)}
-                            />
+                            />}
                         </div>
                     </div>
                 </div>

@@ -32,10 +32,7 @@ export class EnkaImportComponent extends React.Component {
         };
     }
 
-    show(uid) {
-        if (uid) {
-            this.component.handleLoadUid(uid);
-        }
+    show() {
         this.setState({
             isVisible: true,
         });
@@ -75,7 +72,7 @@ export class EnkaImportComponent extends React.Component {
         return (
             <DialogContainer
                 addClass="enka-import-modal"
-                width={600}
+                width={680}
                 isVisible={this.state.isVisible}
                 maxHeight={true}
                 title={lang.get('enka_import.window_title')}
@@ -88,6 +85,7 @@ export class EnkaImportComponent extends React.Component {
                     saveCalcSet={(set) => this.saveCalcSet(set)}
                     saveAllCharacters={(chars) => this.saveAllCharacters(chars)}
                     saveAllArtifacts={(arts) => this.saveAllArtifacts(arts)}
+                    openGoodImport={() => { this.handleClose(); UI.WindowGood.show(); }}
                 />
             </DialogContainer>
         );

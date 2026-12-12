@@ -8,8 +8,8 @@ import { ControlsBar, ControlsBarDivider } from '../Components/ControlsBar';
 import { TitledButton } from '../Components/Inputs/Buttons';
 
 const lang = new Lang();
-const discordInvite = 'https://discord.gg/EAPKNuT2XQ';
-const telegramInvite = 'https://telegram.me/+Fwi5zbkW54YxNmVi';
+const upstreamSource = 'https://github.com/EugW/calculator';
+const originalSource = 'https://github.com/aspirineilia/genshin_calc_pub';
 
 export class ContactsModal extends NonAppModal {
     createContent() {
@@ -54,15 +54,20 @@ class ContactsComponent extends React.Component {
     render() {
         const title = lang.get('modal_window.contacts');
         return (
-            <DialogContainer addClass="contacts-modal" width={400} centered
+            <DialogContainer addClass="contacts-modal" width={520} centered
                 isVisible={this.state.isVisible} title={title}
                 role="dialog" ariaLabel={title} ariaModal={true}
                 closeCallback={() => this.handleClose()}>
                 <div ref={element => this.content = element} onKeyDown={event => this.handleKeyDown(event)}>
+                    <p>{lang.get('static_site.credits')}</p>
+                    <p>{lang.get('static_site.data_version')}</p>
                     <div className="contacts-links">
-                        <a className="contacts-link" href={discordInvite} target="_blank" rel="noopener noreferrer">Discord</a>
-                        <a className="contacts-link" href={telegramInvite} target="_blank" rel="noopener noreferrer">Telegram</a>
+                        <a className="contacts-link" href={upstreamSource} target="_blank" rel="noopener noreferrer">EugW / calculator</a>
+                        <a className="contacts-link" href={originalSource} target="_blank" rel="noopener noreferrer">ASPirine / source</a>
+                        <a className="contacts-link" href="./LICENSE.txt" target="_blank" rel="noopener noreferrer">MIT License</a>
+                        <a className="contacts-link" href="./THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener noreferrer">Third-party notices</a>
                     </div>
+                    <p>{lang.get('static_site.services')}</p>
                     <ControlsBar>
                         <ControlsBarDivider />
                         <TitledButton type="button" icon="icon-cancel" title={lang.get('modal_buttons.close')}

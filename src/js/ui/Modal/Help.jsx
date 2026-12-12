@@ -30,7 +30,7 @@ export class HelpComponent extends React.Component {
     }
 
     show(title, name) {
-        let url = '/help/'+ lang.getLang() +'/'+ name +'.html?v='+ this.props.app.getVersion();
+        let url = './help/'+ lang.getLang() +'/'+ name +'.html?v='+ this.props.app.getVersion();
 
         this.setState({
             title: title,
@@ -63,6 +63,7 @@ export class HelpComponent extends React.Component {
                 <FullHeight>
                     <FullHeightScrollable>
                         <iframe
+                            title={this.state.title || 'Help'}
                             className="help-iframe"
                             src={this.state.url}
                             width="100%"
