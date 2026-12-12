@@ -113,43 +113,30 @@ export class SettingsView extends React.Component {
             return;
         }
 
-        let reader = new FileReader();
-        reader.readAsText(this.file);
-
+        const reader = new FileReader();
         reader.onload = () => {
-            let backup = Backup.fromString(reader.result);
-            let opts = this.state.load_backup;
-
-            if (this.props.app.storage.loadBackup(backup, opts)) {
+            try {
+                const backup = Backup.fromString(reader.result);
+                if (!backup || !this.props.app.storage.loadBackup(backup, this.state.load_backup)) {
+                    this.backupError();
+                    return;
+                }
                 UI.WindowMessage.show('settings_view.success', 'settings_view.success_text');
                 this.props.app.refresh();
-            } else {
+            } catch {
                 this.backupError();
             }
         };
-
-        reader.onerror = () => {this.backupError();};
+        reader.onerror = () => this.backupError();
+        try {
+            reader.readAsText(this.file);
+        } catch {
+            this.backupError();
+        }
     }
 
     backupError() {
         UI.WindowMessage.show('settings_view.error', 'settings_view.error_text');
-    }
-
-    handleSyncEnable() {
-        this.props.app.enableSync();
-        this.refresh();
-    }
-
-    handleSyncDisable(del_files) {
-        if (del_files) {
-            UI.ConfirmWindow.show('modal.confirm', 'sync.delete_confirm', () => {
-                this.props.app.disableSync(true);
-                this.refresh();
-            });
-        } else {
-            this.props.app.disableSync();
-            this.refresh();
-        }
     }
 
     handleGoodImport() {
@@ -260,13 +247,9 @@ export class SettingsView extends React.Component {
                                     />
                                 </GroupBox>
 
-                                <GroupBox addClass="description" title={lang.get('sync.settings_title')}>
-                                    {parse(lang.get('sync.settings_text'))}
-                                    <GoogleButtons
-                                        app={this.props.app}
-                                        handleSyncDisable={(val) => this.handleSyncDisable(val)}
-                                        handleSyncEnable={() => this.handleSyncEnable()}
-                                    />
+                                <GroupBox addClass="description" title={lang.get('static_site.storage_title')}>
+                                    <p>{lang.get('static_site.storage_local')}</p>
+                                    <p>{lang.get('static_site.storage_backup')}</p>
                                 </GroupBox>
                             </AccordionItem>
                             <AccordionItem id="good" title={lang.get('good_import.title')}>
@@ -318,39 +301,6 @@ export class SettingsView extends React.Component {
                     </FullHeightScrollable>
                 </FullHeight>
             </ReactTab>
-        );
-    }
-}
-
-function GoogleButtons(props) {
-    if (!props.app.storage.sync.isScriptsLoaded()) {
-        return (
-            <div className="beta-warning">
-                {parse(lang.get('sync.api_fail'))}
-            </div>
-        );
-    }
-
-    if (props.app.getSetting('storage_sync_enabled')) {
-        return (<>
-            <TitledButton
-                icon='icon-cancel'
-                title={lang.get('sync.settings_disable')}
-                onClick={() => props.handleSyncDisable()}
-            />
-            <TitledButton
-                icon='icon-delete'
-                title={lang.get('sync.settings_disable_delete')}
-                onClick={() => props.handleSyncDisable(true)}
-            />
-        </>);
-    } else {
-        return (
-            <TitledButton
-                icon='icon-ok'
-                title={lang.get('sync.settings_enable')}
-                onClick={() => props.handleSyncEnable()}
-            />
         );
     }
 }
