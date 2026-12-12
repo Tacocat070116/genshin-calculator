@@ -2,14 +2,14 @@ const levenshtein = require('js-levenshtein');
 
 export class ScannerTextBase {
     removeNonAlnum(text) {
-        let result = text.replace(/^[^\wа-я]+/ig, '');
-        result = result.replace(/[^\wа-я%]+$/ig, '').toLowerCase();
+        let result = text.normalize('NFKC').replace(/^[^\p{L}\p{N}_]+/gu, '');
+        result = result.replace(/[^\p{L}\p{N}_%]+$/gu, '').toLowerCase();
 
         return result;
     }
 
     processName(text) {
-        return text.replace(/[^\wа-я]+$/ig, '').toLowerCase();
+        return text.normalize('NFKC').replace(/[^\p{L}\p{N}_]+$/gu, '').toLowerCase();
     }
 
     strDiff(str1, str2) {

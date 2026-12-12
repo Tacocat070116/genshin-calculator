@@ -42,25 +42,30 @@ export class ScannerTextSubstat extends ScannerTextBase {
 
     getStatName(name, line) {
         let percent = this.isPercentValue(line);
-        let stat;
+        const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+        const input = normalize(name);
+        if (!input) return null;
+        let best = null;
+        let distance = Infinity;
+        let ambiguous = false;
 
-        for (let statName of ['atk', 'def', 'hp']) {
-            let s = UI.Lang.get('stat_artifact.'+ statName).toLowerCase();
-
-            if (this.strDiff(name, s) <= 2) {
-                stat = statName + (percent ? '_percent' : '');
+        for (const statName of ['atk', 'def', 'hp', 'mastery', 'recharge', 'crit_dmg', 'crit_rate']) {
+            const label = normalize(UI.Lang.get('stat_artifact.' + statName));
+            const difference = this.strDiff(input, label);
+            if (difference < distance) {
+                best = statName;
+                distance = difference;
+                ambiguous = false;
+            } else if (difference === distance) {
+                ambiguous = true;
             }
         }
 
-        for (let statName of ['mastery', 'recharge', 'crit_dmg', 'crit_rate']) {
-            let s = UI.Lang.get('stat_artifact.'+ statName).toLowerCase();
-
-            if (this.strDiff(name, s) <= 2) {
-                stat = statName;
-            }
-        }
-
-        return stat;
+        // Korean ATK/DEF labels differ by only two characters. A later fuzzy
+        // match must never overwrite an exact match and change the stat type.
+        const tolerance = input.length <= 3 ? 1 : 2;
+        if (ambiguous || distance > tolerance) return null;
+        return best + (['atk', 'def', 'hp'].includes(best) && percent ? '_percent' : '');
     }
 
     getStatValue(text, line) {
@@ -78,6 +83,6 @@ export class ScannerTextSubstat extends ScannerTextBase {
     }
 
     isPercentValue(text) {
-        return /\d+%/.test(text);
+        return /\d\s*%/.test(text);
     }
 }
