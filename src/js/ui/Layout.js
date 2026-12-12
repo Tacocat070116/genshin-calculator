@@ -46,7 +46,6 @@ export class Layout {
 
         this.addRightSpacer();
 
-        UI.PresetTab.init(app);
         UI.ShareTab.init(app);
         UI.SettingsTab.init(app);
 
