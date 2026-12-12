@@ -28,6 +28,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: npm ci --no-audit --no-fund
+      - run: python3 -m unittest discover -s bin/tests -v
       - run: npm run build:lang
       - run: npm run test:cpu
       - run: npm run build
