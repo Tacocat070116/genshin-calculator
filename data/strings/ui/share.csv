@@ -7,7 +7,7 @@ share_view;confirm_load;Выбранное сохранение загрузит
 share_view;search;Поиск;Search
 share_view;save_placeholder;Введите название сборки;Enter build name
 share_view;stored_title;Сохранённые персонажи;Saved characters
-share_view;showcase_import;Импорт со Стенда;Import from Showcase
+share_view;showcase_import;Импорт Enka JSON;Import Enka JSON
 share_view;build_delete;Удалить;Delete
 share_view;build_overwrite;Перезаписать;Overwrite
 share_view;build_rename;Переименовать;Rename

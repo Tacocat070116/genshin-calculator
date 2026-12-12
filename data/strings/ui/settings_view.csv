@@ -14,7 +14,7 @@ settings_view;error_text;При загрузке файла произошла �
 settings_view;success;Успех;Success
 settings_view;success_text;Резервная копия успешно загружена;Backup is successfully loaded
 
-settings_view;restore_title;Восстановление резервной копии полностью заменяет сохранённые данные. Если вы хотите добавить, а не заменить отдельные элементы отметьте их ниже:;Backup replace all your saved data. If you want to add elements (instead of replacement) check them below:
+settings_view;restore_title;Восстанавливаются только списки, включённые в файл. Пустой список очищает соответствующие сохранения. Отметьте списки ниже, чтобы добавить записи вместо замены:;Only collections included in this file are restored. An included empty collection clears its saved list. Check collections below to add entries instead of replacing them:
 settings_view;restore_chars;Персонажей;Characters
 settings_view;restore_artifacts;Артефакты;Artifacts
 settings_view;restore_rotations;Ротации;Rotations

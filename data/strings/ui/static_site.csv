@@ -1,0 +1,20 @@
+category;name;rus;eng
+enka_import;local_note;"Загрузите JSON Enka или вставьте его содержимое. Проверьте персонажей перед сохранением. Поиск по UID недоступен; файл остаётся в браузере.";"Load a saved Enka JSON file or paste its contents. Review the characters below before saving. Direct UID lookup is unavailable; the file stays in your browser."
+enka_import;select_json;Выберите JSON Enka (до 10 МБ);Choose an Enka JSON file (up to 10 MB)
+enka_import;paste_json;Или вставьте JSON Enka;Or paste Enka JSON
+enka_import;json_placeholder;Ответ стенда с avatarInfoList, ответ сохранённых сборок или объект одного персонажа.;Showcase response with avatarInfoList, a saved-build response, or one avatar object.
+enka_import;preview_json;Просмотреть персонажей;Preview characters
+enka_import;preview_count;Персонажей для импорта:;Characters ready to import:
+enka_import;skipped_count;Пропущено неподдерживаемых или неполных персонажей:;Unsupported or incomplete characters skipped:
+enka_import;empty_file;Поддерживаемые полные данные персонажей не найдены. Сохранённые данные не изменены.;No supported complete character was found. Your existing saved data has not changed.
+enka_import;error_json;Введите корректный JSON или выберите файл JSON. Сохранённые данные не изменены.;Enter valid JSON or choose a JSON file. Your saved data has not changed.
+enka_import;error_format;"Этот формат Enka не поддерживается. Используйте JSON стенда/сборок; файлы GOOD импортируются отдельно.";"This is not a supported Enka export. Use a showcase/build JSON file; artifact-only GOOD files belong in GOOD import."
+enka_import;error_size;JSON слишком велик. Выберите файл меньше 10 МБ.;The JSON is too large. Select a file smaller than 10 MB.
+enka_import;error_count;Файл содержит более 1000 сборок. Разделите его на небольшие файлы.;This file contains more than 1,000 character builds. Split it into smaller exports.
+enka_import;error_read;Не удалось прочитать файл. Выберите его снова или вставьте содержимое JSON.;The file could not be read. Select it again or paste its JSON contents.
+static_site;storage_title;Локальное хранение и резервные копии;Local storage and backups
+static_site;storage_local;Персонажи, артефакты и ротации хранятся в этом браузере. Вход в аккаунт и синхронизация Google Drive в этой версии недоступны.;Characters, artifacts and rotations are stored in this browser. Account login and Google Drive synchronization are not available in this edition.
+static_site;storage_backup;Используйте создание резервной копии выше для загрузки файла, а восстановление — для переноса в другой браузер или устройство. Очистка данных браузера может удалить сохранения.;Use Create backup above to download your data, and Load backup to restore it on another browser or device. Clearing browser data can remove local saves.
+static_site;credits;Независимая версия Tacocat основана на открытом калькуляторе ASPirine, EugW и Darten. Исходный код распространяется по лицензии MIT. Игровые материалы принадлежат HoYoverse / miHoYo.;This independent Tacocat edition is based on the open-source calculator by ASPirine, EugW and Darten. Source code is distributed under the MIT License. Game resources belong to HoYoverse / miHoYo.
+static_site;data_version;"Содержит данные версии 7.2 из исходного проекта. Результаты зависят от выбранных условий; новые изменения игры не добавляются автоматически.";"Includes the upstream 7.2 data snapshot. Individual results depend on the selected conditions; newer game changes are not added automatically."
+static_site;services;Эта версия использует локальные сохранения и импорт JSON. Вход в аккаунт, общие сборки и облачная синхронизация недоступны.;This edition uses local saves and JSON imports. Account login, community presets and cloud sync are unavailable.
