@@ -1,229 +1,153 @@
 import React from 'react';
-import SimpleBar from 'simplebar-react';
-import "../../../css/Components/Enka.css"
+import "../../../css/Components/Enka.css";
 
 import { CharacterList } from './Character/List';
 import { ControlsBar, ControlsBarDivider } from './ControlsBar';
-import { EnkaApi } from '../../classes/API/Enka';
-import { TextInput } from './Inputs/Input';
+import { EnkaApi, ENKA_IMPORT_MAX_BYTES } from '../../classes/API/Enka';
 import { TitledButton } from './Inputs/Buttons';
-import { FullHeight, FullHeightScrollable, FullHeightStatic } from './FullHeight';
-import { Dropdown } from './Inputs/Dropdown';
+import { FullHeight, FullHeightScrollable } from './FullHeight';
 
 export class EnkaApp extends React.Component {
     constructor(props) {
         super(props);
-
         this.state = {
-            height: props.contentHeight || 0,
-            uid: '',
-            uidIsValid: false,
+            jsonText: '',
+            filename: '',
             isLoading: false,
-            isError: false,
-            isEmpty: false,
+            error: '',
+            hasImported: false,
             characters: [],
             artifacts: [],
-            player: {},
-            selectedHash: '',
+            skipped: 0,
         };
-
         this.api = new EnkaApi();
+        this.importRequest = 0;
     }
 
-    handleChangeUid(value) {
-        value = value.replace(/[^a-z0-9_.]/ig, '');
-        this.setState((state) => ({
-            uid: value,
-            selectedHash: value == state.uid ? state.selectedHash : '',
-        }));
+    componentWillUnmount() {
+        this.importRequest++;
     }
 
-    handleLoadUid(uid) {
-        let currentUid = uid || this.state.uid;
-        let currentHash = uid && uid != this.state.uid ? '' : this.state.selectedHash;
-        let newState = {
-            isLoading: true,
-            isError: false,
-        };
-        if (uid) {
-            newState.uid = uid;
-            if (uid != this.state.uid) {
-                newState.selectedHash = '';
-            }
-        }
-
-        this.setState(newState);
-        this.api.load(currentUid, currentHash, (data) => this.dataLoaded(data));
+    resetPreview() {
+        return {error: '', hasImported: false, characters: [], artifacts: [], skipped: 0};
     }
 
-    handleChangeHash(hash) {
-        this.setState({
-            selectedHash: hash,
-        }, () => this.handleLoadUid());
+    handleTextChange(text) {
+        this.importRequest++;
+        this.setState({...this.resetPreview(), jsonText: text, filename: '', isLoading: false});
     }
 
-    dataLoaded(data) {
-        if (!data) {
-            this.setState({
-                isLoading: false,
-                isError: true,
-                player: {},
-            });
+    async handleFile(event) {
+        const file = event.target.files?.[0];
+        event.target.value = '';
+        if (!file) return;
+        const request = ++this.importRequest;
+        this.setState({...this.resetPreview(), isLoading: true, filename: file.name, jsonText: ''});
+        if (file.size > ENKA_IMPORT_MAX_BYTES) {
+            this.setState({isLoading: false, error: 'enka_import.error_size'});
             return;
         }
-
-        let hash = this.state.selectedHash || '';
-        let hashes = Array.isArray(data.player.hashes) ? data.player.hashes : this.state.player.hashes;
-
-        if (Array.isArray(hashes)) {
-            let found = false;
-            for (let item of hashes) {
-                if (this.state.selectedHash == item.hash) {
-                    hash = item.hash;
-                    found = true;
-                    break;
-                }
-            }
-
-            if (!found && hashes.length) {
-                hash = hashes[0].hash;
-            }
+        try {
+            const text = await file.text();
+            if (request !== this.importRequest) return;
+            this.importText(text);
+        } catch {
+            if (request === this.importRequest) this.setState({isLoading: false, error: 'enka_import.error_read'});
         }
+    }
 
-        // Username lookups return the profile list first; follow it with the first profile builds request.
-        let shouldLoadBuilds = Array.isArray(data.player.hashes) && data.characters.length == 0 && !!hash;
-
+    importText(text = this.state.jsonText) {
+        let result;
+        try {
+            result = this.api.importJSON(text);
+        } catch {
+            result = {ok: false, error: 'enka_import.error_format'};
+        }
+        if (!result.ok) {
+            this.setState({...this.resetPreview(), isLoading: false, error: result.error});
+            return;
+        }
         this.setState({
-            isLoading: shouldLoadBuilds,
-            isEmpty: data.characters.length == 0,
-            characters: data.characters,
-            artifacts: data.artifacts,
-            player: { hashes: hashes },
-            selectedHash: hash,
-        }, () => {
-            if (shouldLoadBuilds) {
-                this.handleLoadUid();
-            }
+            isLoading: false,
+            error: '',
+            hasImported: true,
+            characters: result.data.characters,
+            artifacts: result.data.artifacts,
+            skipped: result.skipped,
         });
     }
 
     render() {
-        let uidIsValid = this.api.isValidUid(this.state.uid);
-
-        let content = '';
-        if (this.state.isLoading) {
-            content = UI.Lang.get('enka_import.loading');
-        } else if (this.state.isError) {
-            content = UI.Lang.get('enka_import.error');
-        } else if (this.state.isEmpty) {
-            content = (
-                <>
-                    <p>{UI.Lang.get('enka_import.empty')}</p>
-                    <img src={'/images/help/showcase_' + UI.Lang.getLang() +'.png'} />
-                </>
-            );
-        } else if (Object.keys(this.state.player).length > 0) {
-            content = (
-                <CharacterList
-                    items={this.state.characters}
-                    statDetails={true}
-                    artifactDetails={true}
-                    buttons={[
-                        {
-                            icon: 'gi-share-overwrite',
-                            tooltip: UI.Lang.get('enka_import.save_char'),
-                            callback: (set) => this.props.saveCalcSet(set),
-                        },
-                        {
-                            icon: 'gi-share-load',
-                            tooltip: UI.Lang.get('enka_import.load_char'),
-                            callback: (set) => this.props.applyCalcSet(set),
-                        },
-                    ]}
-                />
-            );
-        }
-
+        const lang = UI.Lang;
+        const {characters, artifacts, hasImported, isLoading, error, skipped} = this.state;
         return (
             <FullHeight>
-                <FullHeightStatic>
-                    <ControlsBar>
-                        <div>{UI.Lang.get('enka_import.enter_uid')}</div>
-                        <TextInput
-                            value={this.state.uid}
-                            addClass="enka-uid resizable"
-                            onChange={(value) => {this.handleChangeUid(value);}}
-                            onEnter={() => this.handleLoadUid()}
+                <FullHeightScrollable>
+                    <p className="enka-import-note">{lang.get('enka_import.local_note')}</p>
+                    <label className="enka-file-label">
+                        <span>{lang.get('enka_import.select_json')}</span>
+                        <input type="file" accept=".json,application/json" onChange={event => this.handleFile(event)} />
+                    </label>
+                    <label className="enka-text-label">
+                        <span>{lang.get('enka_import.paste_json')}</span>
+                        <textarea
+                            rows={4}
+                            value={this.state.jsonText}
+                            placeholder={lang.get('enka_import.json_placeholder')}
+                            spellCheck={false}
+                            onChange={event => this.handleTextChange(event.target.value)}
                         />
+                    </label>
+                    <ControlsBar>
                         <TitledButton
                             icon="button-icon-ok"
-                            title={UI.Lang.get('enka_import.button')}
-                            disabled={!uidIsValid || this.state.isLoading}
-                            onClick={() => this.handleLoadUid()}
+                            title={lang.get('enka_import.preview_json')}
+                            disabled={!this.state.jsonText.trim() || isLoading}
+                            onClick={() => this.importText()}
                         />
-                        <ControlsBarDivider/>
-                        <a href="https://enka.network/" target="_blank" className="enka-icon" />
+                        <ControlsBarDivider />
+                        <TitledButton
+                            icon="button-icon-ok"
+                            title={lang.get('good_import.open_window') + ' (GOOD)'}
+                            onClick={() => this.props.openGoodImport()}
+                        />
                     </ControlsBar>
+                    <div role="status" aria-live="polite" className="enka-import-status">
+                        {isLoading ? lang.get('enka_import.loading') : ''}
+                        {error ? lang.get(error) : ''}
+                        {hasImported ? <>
+                            {lang.get('enka_import.preview_count')} {characters.length}
+                            {this.state.filename ? ' — ' + this.state.filename : ''}
+                            {skipped > 0 ? <p>{lang.get('enka_import.skipped_count')} {skipped}</p> : null}
+                            {!characters.length ? <p>{lang.get('enka_import.empty_file')}</p> : null}
+                        </> : null}
+                    </div>
                     <ControlsBar>
                         <TitledButton
                             icon="button-icon-ok"
-                            title={UI.Lang.get('enka_import.save_all_chars')}
-                            disabled={this.state.characters == 0}
-                            onClick={() => this.props.saveAllCharacters(this.state.characters)}
+                            title={lang.get('enka_import.save_all_chars')}
+                            disabled={!characters.length || isLoading}
+                            onClick={() => this.props.saveAllCharacters(characters)}
                         />
                         <TitledButton
                             icon="button-icon-ok"
-                            title={UI.Lang.get('enka_import.save_all_arts')}
-                            disabled={this.state.artifacts == 0}
-                            onClick={() => this.props.saveAllArtifacts(this.state.artifacts)}
+                            title={lang.get('enka_import.save_all_arts')}
+                            disabled={!artifacts.length || isLoading}
+                            onClick={() => this.props.saveAllArtifacts(artifacts)}
                         />
                     </ControlsBar>
                     <div className="gi-hr" />
-                    {
-                        !this.state.isLoading && this.state.player.hashes && this.state.player.hashes.length > 0
-                        ? <HashesList
-                            items={this.state.player.hashes}
-                            selected={this.state.selectedHash}
-                            onChange={(hash) => this.handleChangeHash(hash)}
-                        /> : ''
-                    }
-                </FullHeightStatic>
-                <FullHeightScrollable>
-                    {content}
+                    {hasImported && characters.length > 0 ? <CharacterList
+                        items={characters}
+                        statDetails={true}
+                        artifactDetails={true}
+                        buttons={[
+                            {icon: 'gi-share-overwrite', tooltip: lang.get('enka_import.save_char'), callback: set => this.props.saveCalcSet(set)},
+                            {icon: 'gi-share-load', tooltip: lang.get('enka_import.load_char'), callback: set => this.props.applyCalcSet(set)},
+                        ]}
+                    /> : null}
                 </FullHeightScrollable>
             </FullHeight>
         );
     }
-}
-
-function HashesList(props) {
-    let items = [];
-
-    for (let item of props.items) {
-        let text = item.name;
-        if (item.uid) {
-            text += ' ('+ item.uid +')';
-        }
-        if (item.ar) {
-            text += ' '+ item.ar +'AR';
-        }
-        if (item.region) {
-            text += ' '+ item.region;
-        }
-
-        items.push({
-            value: item.hash,
-            text: text,
-        });
-    }
-
-    return (
-        <div>
-            <Dropdown
-                items={items}
-                selected={props.selected}
-                onChange={(item) => props.onChange(item.value)}
-            />
-        </div>
-    );
 }
