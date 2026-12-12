@@ -11,6 +11,54 @@ out_dir = os.path.join(dirname, '../src/js/lang/')
 langs = ['eng', 'rus']
 
 
+def add_korean_locale(result):
+    """Build an offline Korean pack without changing the upstream languages.
+
+    English remains the per-key fallback for a future upstream addition. The
+    release verifier checks coverage so missing translations are not silently
+    shipped as a completed Korean release.
+    """
+    english = result['eng']
+    korean = {category: dict(values) for category, values in english.items()}
+    translated = set()
+    provenance = {}
+    locale_root = os.path.join(dirname, '../data/locales/ko')
+    for layer in ('official', 'ui', 'names', 'mechanics', 'weapons-mechanics', 'supplement', 'features-head', 'features-tail', 'shell'):
+        filename = os.path.join(locale_root, layer + '.json')
+        if not os.path.isfile(filename):
+            continue
+        with open(filename, encoding='utf-8') as source:
+            overlay = json.load(source)
+        if not isinstance(overlay, dict):
+            raise ValueError(f'Korean overlay must be an object: {filename}')
+        for category, values in overlay.items():
+            if not isinstance(values, dict):
+                raise ValueError(f'Invalid Korean category {category}: {filename}')
+            for key, value in values.items():
+                if not isinstance(value, str) or not value.strip():
+                    raise ValueError(f'Empty Korean string {category}.{key}: {filename}')
+                korean.setdefault(category, {})[key] = value
+                if key in english.get(category, {}):
+                    translated.add((category, key))
+                provenance[f'{category}.{key}'] = layer
+    result['kor'] = korean
+    missing = sorted(
+        f'{category}.{key}' for category, values in english.items()
+        for key, value in values.items()
+        if value.strip() and (category, key) not in translated
+    )
+    metadata = {
+        'locale': 'ko-KR',
+        'sourceKeys': sum(len(values) for values in english.values()),
+        'translatedKeys': len(translated),
+        'fallbackKeys': missing,
+        'layers': {layer: sum(value == layer for value in provenance.values())
+                   for layer in sorted(set(provenance.values()))},
+    }
+    print(f'Korean coverage: {len(translated)} translated, {len(missing)} fallback keys')
+    return metadata
+
+
 def is_strict_release_file(filename):
     """Reject new release-localized conflicts while preserving legacy debt."""
 
@@ -94,11 +142,18 @@ for pack in packs:
 
             result[lang][item['category']][item['name']] = item[lang]
 
-    for lang in langs:
+    korean_metadata = add_korean_locale(result) if pack['name'] == 'base' else None
+
+    for lang in result:
         out_name = pack['output'].replace('%', lang)
         f = open(out_name, 'w', encoding='utf-8')
         f.write('window.lang_name = "' + lang + '";\n')
         f.write('window.lang_strings = ')
         f.write(json.dumps(result[lang], sort_keys=True, indent=1, ensure_ascii=False))
+        f.write(';\n')
+        if lang == 'kor':
+            f.write('window.lang_meta = ')
+            f.write(json.dumps(korean_metadata, sort_keys=True, ensure_ascii=False))
+            f.write(';\n')
         f.close()
-    print(f"Generated {pack['name']} strings: {len(files)} CSV files, {len(items)} entries, {len(langs)} languages")
+    print(f"Generated {pack['name']} strings: {len(files)} CSV files, {len(items)} entries, {len(result)} languages")
