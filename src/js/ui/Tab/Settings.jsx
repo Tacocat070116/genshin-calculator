@@ -24,7 +24,7 @@ let lang = new Lang();
 
 const GPU_BATCH_SIZE_SETTING = 'artifact_suggest_gpu_batch_size';
 const GPU_BATCH_SIZE_OPTIONS = [
-    { value: 'auto', text: 'Auto' },
+    { value: 'auto', text: lang.get('locale_helper.auto') },
     { value: '262144', text: '256K' },
     { value: '524288', text: '512K' },
     { value: '1048576', text: '1M' },
