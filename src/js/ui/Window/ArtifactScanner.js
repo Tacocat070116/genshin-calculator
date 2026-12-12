@@ -36,7 +36,8 @@ export class ArtifactScanner extends Window {
         this.back.addClass('gi-window-artifact-scanner-back');
 
         let html = '<div class="gi-scanner-image-preview" id="img_preview">';
-        html += '<img src="./images/help/scanner_'+ UI.Lang.getLang() +'.png">';
+        const exampleLanguage = UI.Lang.getLang() === 'kor' ? 'eng' : UI.Lang.getLang();
+        html += '<img src="./images/help/scanner_'+ exampleLanguage +'.png" alt="'+ UI.Lang.get('modal_window.scanning_artifact') +'">';
         html += '</div>';
         html += '<div class="gi-scanner-image-controls">';
         html += UI.Lang.get('scanner.paste') +'<br><input type="file" id="file" />';
