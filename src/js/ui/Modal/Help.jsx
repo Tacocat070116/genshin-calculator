@@ -27,6 +27,18 @@ export class HelpComponent extends React.Component {
         this.state = {
             isVisible: false,
         };
+        this.syncTheme = () => {
+            const root = this.frame?.contentDocument?.documentElement;
+            if (root) root.dataset.theme = document.documentElement.dataset.theme || 'mint';
+        };
+    }
+
+    componentDidMount() {
+        document.addEventListener('calculator-theme-change', this.syncTheme);
+    }
+
+    componentWillUnmount() {
+        document.removeEventListener('calculator-theme-change', this.syncTheme);
     }
 
     show(title, name) {
@@ -63,11 +75,13 @@ export class HelpComponent extends React.Component {
                 <FullHeight>
                     <FullHeightScrollable>
                         <iframe
+                            ref={frame => { this.frame = frame; }}
                             title={this.state.title || 'Help'}
                             className="help-iframe"
                             src={this.state.url}
                             width="100%"
                             onLoad={(event) => {
+                                this.syncTheme();
                                 event.target.style.height = (event.target.contentWindow.document.body.scrollHeight + 50) + 'px';
                             }}
                         />
