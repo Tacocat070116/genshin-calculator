@@ -1,14 +1,9 @@
 import { Artifact } from "../Artifact";
 import { CalcSet } from "../CalcSet";
-import { prepareUid } from "./Uid";
 import { ENKA_AFFIXES } from "./EnkaAffixes";
 
-// Numeric UID -> current showcase (no trailing slash!)
-const API_UID = '/back/proxy/enka/uid/<uid>';
-// Username -> profile hoyos list
-const API_HOYOS = '/back/proxy/enka/profile/<uid>/hoyos/';
-// Username + hash -> saved builds
-const API_BUILDS = '/back/proxy/enka/profile/<uid>/hoyos/<hash>/builds/';
+export const ENKA_IMPORT_MAX_BYTES = 10 * 1024 * 1024;
+const ENKA_IMPORT_MAX_CHARACTERS = 1000;
 const HOYO_TYPE_GENSHIN = 0;
 
 const SLOT_DATA = {
@@ -20,41 +15,49 @@ const SLOT_DATA = {
 };
 
 export class EnkaApi {
-    load(uid, hash, callback) {
-        let xhr = new XMLHttpRequest();
-        let url;
+    // GitHub Pages has no Enka proxy. Parse a user-selected export locally;
+    // this method never fetches a UID, profile, or remote URL.
+    importJSON(text) {
+        if (typeof text !== 'string' || !text.trim()) {
+            return {ok: false, error: 'enka_import.error_json'};
+        }
+        if (text.length > ENKA_IMPORT_MAX_BYTES) {
+            return {ok: false, error: 'enka_import.error_size'};
+        }
+
+        let json;
+        try {
+            json = JSON.parse(text.replace(/^\uFEFF/, ''));
+        } catch {
+            return {ok: false, error: 'enka_import.error_json'};
+        }
+        if (!json || typeof json !== 'object' || Array.isArray(json)) {
+            return {ok: false, error: 'enka_import.error_format'};
+        }
+
         let mode;
-
-        let isNumericUid = /^1?\d{9}$/.test(uid);
-
-        if (isNumericUid) {
-            // Numeric UID - get current showcase directly
-            url = API_UID.replace('<uid>', prepareUid(uid));
+        let count;
+        if (Array.isArray(json.avatarInfoList)) {
             mode = 'uid';
-        } else if (hash) {
-            // Username with hash - get specific builds
-            url = API_BUILDS.replace('<uid>', prepareUid(uid)).replace('<hash>', hash);
-            mode = 'builds';
+            count = json.avatarInfoList.length;
+        } else if (json.avatarId && json.propMap && json.skillLevelMap) {
+            mode = 'uid';
+            json = {avatarInfoList: [json]};
+            count = 1;
         } else {
-            // Username without hash - get hoyos list
-            url = API_HOYOS.replace('<uid>', prepareUid(uid));
-            mode = 'hoyos';
+            const keys = Object.keys(json);
+            if (!keys.length || !keys.every(key => /^\d+$/.test(key) && Array.isArray(json[key]))) {
+                return {ok: false, error: 'enka_import.error_format'};
+            }
+            mode = 'builds';
+            count = keys.reduce((total, key) => total + json[key].length, 0);
         }
 
-        xhr.open('GET', url);
-        xhr.onload = () => callback(this.processData(xhr.response, mode));
-        xhr.onerror = () => callback();
-        xhr.send();
-    }
-
-    isValidUid(uid) {
-        if (/^1?\d{9}$/.exec(uid)) {
-            return true;
-        } else if (/^\d/.exec(uid)) {
-            return false;
+        if (count > ENKA_IMPORT_MAX_CHARACTERS) {
+            return {ok: false, error: 'enka_import.error_count'};
         }
-
-        return uid.length > 0;
+        const data = mode === 'uid' ? this.processUidData(json) : this.processBuildsData(json);
+        return {ok: true, data, skipped: count - data.characters.length};
     }
 
     processData(data, mode) {
@@ -141,7 +144,7 @@ export class EnkaApi {
                 let calcset = processChar(build.avatar_data);
                 if (calcset) {
                     characters.push({
-                        title: build.name,
+                        title: typeof build.name === 'string' ? build.name : '',
                         set: calcset,
                     });
 
@@ -220,6 +223,11 @@ function getChars(data) {
 }
 
 function processChar(data) {
+    if (!data || typeof data !== 'object' || !data.propMap ||
+        !data.skillLevelMap || typeof data.skillLevelMap !== 'object') return;
+    const importedLevel = Number.parseInt(data.propMap['4001']?.ival);
+    const importedAscension = Number.parseInt(data.propMap['1002']?.ival);
+    if (!Number.isFinite(importedLevel) || !Number.isFinite(importedAscension)) return;
     try {
         let set = new CalcSet();
 
@@ -231,8 +239,8 @@ function processChar(data) {
 
         set.setChar(char);
         set.setCharLevels({
-            level: Math.min(100, Math.max(1, parseInt(data.propMap['4001'].ival))),
-            ascension: Math.min(6, Math.max(0, parseInt(data.propMap['1002'].ival))),
+            level: Math.min(100, Math.max(1, importedLevel)),
+            ascension: Math.min(6, Math.max(0, importedAscension)),
             constellation: Math.min(6, Math.max(0, data.talentIdList ? data.talentIdList.length : 0)),
         });
 
