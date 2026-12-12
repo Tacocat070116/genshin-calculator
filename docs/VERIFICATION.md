@@ -50,8 +50,9 @@ GitHub 로그인 후 공개 포크 [Tacocat070116/genshin-calculator](https://gi
 | --- | --- |
 | 사용자 공개 저장소 생성 | 확인 완료: `Tacocat070116/genshin-calculator` |
 | Pages 배포 원본 설정 | 확인 완료: GitHub Actions |
-| 로컬 수정본의 원격 업로드 | 아직 검증하지 않음 |
-| GitHub Actions 실행 및 성공 | 아직 검증하지 않음 |
-| 공개 Pages URL과 서비스 동작 | 아직 검증하지 않음 |
+| 로컬 수정본의 원격 업로드 | 48개 수정·신규 파일을 반영. 배포 커밋 `d7f460962126a580a752e058aae61bc4c4760d8d`의 전체 Git 트리가 테스트한 로컬 소스 트리 `54149d83e057b28d4ef36947013db242a51787ec`와 일치 |
+| GitHub Actions 실행 및 성공 | [실행 48951586475](https://github.com/Tacocat070116/genshin-calculator/actions/runs/48951586475)의 build·deploy 작업 성공. CPU 검사 101개 묶음, 테스트 1,088개 통과·1개 건너뜀. 정적 자산 검사도 통과 |
+| 공개 Pages URL과 서비스 동작 | [공개 계산기](https://tacocat070116.github.io/genshin-calculator/)에서 합성 GOOD 10개 가져오기, CPU 추천 계산 32개 조합, 평균 피해량 666인 첫 추천 결과의 5부위 상세, 새로고침 후 인벤토리·계산 목표 유지 확인 |
+| 공개 한국어 사용 안내 | [한국어 안내](https://tacocat070116.github.io/genshin-calculator/help/kor/getting-started.html)의 본문과 계산기·예제·라이선스 링크 표시 확인 |
 
-저장소 생성과 배포 원본 설정만으로 공개 배포가 완료된 것은 아니다. 업로드 후에는 반영된 커밋, Actions 성공 결과와 실제 공개 Pages URL을 별도로 확인해야 한다. 미리보기 주소는 공개 배포 주소가 아니다.
+위 기록은 배포 커밋 `d7f460962126a580a752e058aae61bc4c4760d8d`와 해당 Actions 실행을 기준으로 한다. 이후 공개 주소와 검증 결과를 적은 문서만 갱신했다. 공개 사이트에서 확인한 동작은 위 표에 명시했으며, 앞서 수행한 로컬 브라우저 검증 전체를 공개 사이트에서 반복한 것은 아니다. 모든 캐릭터·장비 조합의 게임 내 실측 또는 GPU·모바일 실기기 검증을 완료한 것으로 해석하면 안 된다.
